@@ -2,6 +2,14 @@
   {
     "company": "Apple",
     "companySlug": "apple",
+    "title": "On the Efficiency of Structured Pruning in Small Language Model Pretraining",
+    "url": "https://machinelearning.apple.com/research/efficiency-structured-pruning",
+    "date": "2026-11-30",
+    "summary": "Companies that deploy generative language models on edge devices often need to train small models from scratch due to legal, data-governance, or product-customization requirements. An alternative approach is to train an…"
+  },
+  {
+    "company": "Apple",
+    "companySlug": "apple",
     "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
     "url": "https://machinelearning.apple.com/research/depth-pro-2-monocular",
     "date": "2026-11-20",
@@ -30,6 +38,14 @@
     "url": "https://machinelearning.apple.com/research/multimodal-models-imagine-sheep",
     "date": "2026-11-11",
     "summary": "Yes. We find that large multimodal models develop mental imagery when solving spatial puzzles, and they do imagine sheep when solving sheep puzzles. We fine-tune a Qwen3.5 VLM to solve twelve diverse visual reasoning tas…"
+  },
+  {
+    "company": "Apple",
+    "companySlug": "apple",
+    "title": "TIDE: Every Layer Knows the Token Beneath the Context",
+    "url": "https://machinelearning.apple.com/research/tide-token-embedding",
+    "date": "2026-11-11",
+    "summary": "We revisit a universally accepted but under-examined design choice in every modern LLM: a token index is looked up once at the input embedding layer and then permanently discarded. This single-injection assumption induce…"
   },
   {
     "company": "Apple",
@@ -382,21 +398,5 @@
     "url": "https://machinelearning.apple.com/research/video-caption-quality",
     "date": "2026-09-11",
     "summary": "Evaluating video captioning remains a critical challenge for Visual Large Language Models (VLLMs). Existing metrics primarily rely on matching generated text against ground-truth references. This paradigm suffers from th…"
-  },
-  {
-    "company": "Apple",
-    "companySlug": "apple",
-    "title": "REFACTOR-VLA: Unsupervised Library Learning of Typed Motor Programs",
-    "url": "https://machinelearning.apple.com/research/refactor-vla-motor-programs",
-    "date": "2026-09-02",
-    "summary": "Most current vision-language-action (VLA) models—such as OpenVLA, π0, RT-2, and RDT-1B—are “monolithic.” This means they generate raw motor commands or very short sequences of actions, without organizing behaviors into r…"
-  },
-  {
-    "company": "Apple",
-    "companySlug": "apple",
-    "title": "Agent Seer: Synthesizing Scenarios from Specification Understanding",
-    "url": "https://machinelearning.apple.com/research/agent-seer-synthesizing-scenarios",
-    "date": "2026-08-28",
-    "summary": "Evaluating AI agents that use external tools requires realistic test scenarios that capture how practitioners compose tools and iterate across conversation turns. Constructing such scenarios by hand demands deep domain e…"
   }
 ]
