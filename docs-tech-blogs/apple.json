@@ -2,6 +2,38 @@
   {
     "company": "Apple",
     "companySlug": "apple",
+    "title": "FastFrames: Video Generation at Interactive Latency",
+    "url": "https://machinelearning.apple.com/research/fastframes-video-generation",
+    "date": "2026-12-03",
+    "summary": "Autoregressive video diffusion models generate frames based on new observations and inputs, making them a promising medium for interactive visual experiences. However, existing models can be orders of magnitude too slow…"
+  },
+  {
+    "company": "Apple",
+    "companySlug": "apple",
+    "title": "HyperTransport: Amortized Conditioning of T2I Generative Models",
+    "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+    "date": "2026-12-03",
+    "summary": "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. Fine-tuning these models can be costly, and while prompting can be practical for controllability,…"
+  },
+  {
+    "company": "Apple",
+    "companySlug": "apple",
+    "title": "Points That Matter: Informative Point Selection for Training-Free Referring Segmentation",
+    "url": "https://machinelearning.apple.com/research/informative-point-selection",
+    "date": "2026-12-03",
+    "summary": "A small set of point prompts can connect language-based localization to pixel-level segmentation, but its usefulness depends on which points are selected. A coarse bounding box may include distractors and background, and…"
+  },
+  {
+    "company": "Apple",
+    "companySlug": "apple",
+    "title": "Statistically Optimal and Near Linear Time Hypothesis Selection",
+    "url": "https://machinelearning.apple.com/research/optimal-hypothesis-selection",
+    "date": "2026-12-03",
+    "summary": "In hypothesis selection we are given n distributions q_1, …, q_n on a countable domain X and samples from an unknown distribution p. The goal is a distribution q with TV(p, q) ≤ α min_i TV(p, q_i) + ε. The factor α = 2 i…"
+  },
+  {
+    "company": "Apple",
+    "companySlug": "apple",
     "title": "On the Efficiency of Structured Pruning in Small Language Model Pretraining",
     "url": "https://machinelearning.apple.com/research/efficiency-structured-pruning",
     "date": "2026-11-30",
@@ -366,37 +398,5 @@
     "url": "https://machinelearning.apple.com/research/trajectory-teacher-flow-matching",
     "date": "2026-09-16",
     "summary": "Discrete flow matching generates text by iteratively transforming noise tokens into coherent language, but may require hundreds of forward passes. Distillation uses the multi-step trajectory to train a student to reprodu…"
-  },
-  {
-    "company": "Apple",
-    "companySlug": "apple",
-    "title": "How Value Induction Reshapes LLM Behaviour",
-    "url": "https://machinelearning.apple.com/research/value-induction-llm-behaviour",
-    "date": "2026-09-16",
-    "summary": "Conversational Large Language Models are post-trained on language that expresses specific behavioural traits, such as curiosity, open-mindedness, and empathy, and values, such as helpfulness, harmlessness, and honesty. T…"
-  },
-  {
-    "company": "Apple",
-    "companySlug": "apple",
-    "title": "DiscoSign: Discourse-Aware Text to Sign Language Gloss Translation",
-    "url": "https://machinelearning.apple.com/research/discosign-gloss-translation",
-    "date": "2026-09-11",
-    "summary": "Sign language processing systems have traditionally operated at the sentence level, ignoring critical discourse phenomena fundamental to sign language comprehension. We introduce DiscoSign, a computational approach for d…"
-  },
-  {
-    "company": "Apple",
-    "companySlug": "apple",
-    "title": "SimpleDesign: A Joint Model for Protein Sequence and Structure Codesign",
-    "url": "https://machinelearning.apple.com/research/simpledesign-protein-codesign",
-    "date": "2026-09-11",
-    "summary": "Proteins are fundamental to biological processes, with their function determined by the complex interplay between the amino acid sequence and the three-dimensional structure. Developing generative models capable of under…"
-  },
-  {
-    "company": "Apple",
-    "companySlug": "apple",
-    "title": "Putting Captions to the Test: Evaluating Video Caption Quality through Multiple-Choice Question Answering",
-    "url": "https://machinelearning.apple.com/research/video-caption-quality",
-    "date": "2026-09-11",
-    "summary": "Evaluating video captioning remains a critical challenge for Visual Large Language Models (VLLMs). Existing metrics primarily rely on matching generated text against ground-truth references. This paradigm suffers from th…"
   }
 ]
