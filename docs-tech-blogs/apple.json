@@ -2,6 +2,14 @@
   {
     "company": "Apple",
     "companySlug": "apple",
+    "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+    "url": "https://machinelearning.apple.com/research/core-contextual-representations",
+    "date": "2026-12-05",
+    "summary": "We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, conditions the other…"
+  },
+  {
+    "company": "Apple",
+    "companySlug": "apple",
     "title": "FastFrames: Video Generation at Interactive Latency",
     "url": "https://machinelearning.apple.com/research/fastframes-video-generation",
     "date": "2026-12-03",
@@ -390,13 +398,5 @@
     "url": "https://machinelearning.apple.com/research/shared-selective-persistent-memory",
     "date": "2026-09-16",
     "summary": "Agentic LLM systems that generate code through multi-turn tool use face a fundamental context problem: each session starts from zero, discarding the configuration choices, domain constraints, data schemas, and tool-use p…"
-  },
-  {
-    "company": "Apple",
-    "companySlug": "apple",
-    "title": "Trajectory as the Teacher: Few-Step Discrete Flow Matching via Energy-Navigated Distillation",
-    "url": "https://machinelearning.apple.com/research/trajectory-teacher-flow-matching",
-    "date": "2026-09-16",
-    "summary": "Discrete flow matching generates text by iteratively transforming noise tokens into coherent language, but may require hundreds of forward passes. Distillation uses the multi-step trajectory to train a student to reprodu…"
   }
 ]
