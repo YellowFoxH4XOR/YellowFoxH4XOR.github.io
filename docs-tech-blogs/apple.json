@@ -2,6 +2,14 @@
   {
     "company": "Apple",
     "companySlug": "apple",
+    "title": "Rubrics as Privileged Information for Open-Ended Generation",
+    "url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
+    "date": "2026-12-07",
+    "summary": "On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has shown promise in verifiable domains like math, where hard privileged information (PI) in the form of…"
+  },
+  {
+    "company": "Apple",
+    "companySlug": "apple",
     "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
     "url": "https://machinelearning.apple.com/research/core-contextual-representations",
     "date": "2026-12-05",
@@ -390,13 +398,5 @@
     "url": "https://machinelearning.apple.com/research/glyph-column-description-tagging",
     "date": "2026-09-16",
     "summary": "Enterprise data lakes accumulate tables faster than human stewards can document or classify them, leaving columns with missing descriptions and unassigned governance labels. This documentation debt undermines data discov…"
-  },
-  {
-    "company": "Apple",
-    "companySlug": "apple",
-    "title": "Shared Selective Persistent Memory for Agentic LLM Systems",
-    "url": "https://machinelearning.apple.com/research/shared-selective-persistent-memory",
-    "date": "2026-09-16",
-    "summary": "Agentic LLM systems that generate code through multi-turn tool use face a fundamental context problem: each session starts from zero, discarding the configuration choices, domain constraints, data schemas, and tool-use p…"
   }
 ]
