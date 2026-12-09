@@ -2,6 +2,22 @@
   {
     "company": "NVIDIA",
     "companySlug": "nvidia",
+    "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+    "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+    "date": "2026-12-09",
+    "summary": "The NVIDIA Collective Communication Library (NCCL) implements multi-GPU and multi-node communication primitives optimized for NVIDIA GPUs and networking. When..."
+  },
+  {
+    "company": "NVIDIA",
+    "companySlug": "nvidia",
+    "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+    "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+    "date": "2026-12-08",
+    "summary": "Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can..."
+  },
+  {
+    "company": "NVIDIA",
+    "companySlug": "nvidia",
     "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
     "url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/",
     "date": "2026-12-08",
@@ -14,6 +30,14 @@
     "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
     "date": "2026-12-08",
     "summary": "Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also..."
+  },
+  {
+    "company": "NVIDIA",
+    "companySlug": "nvidia",
+    "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+    "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+    "date": "2026-12-08",
+    "summary": "Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these..."
   },
   {
     "company": "NVIDIA",
@@ -374,29 +398,5 @@
     "url": "https://developer.nvidia.com/blog/accelerating-reinforcement-learning-weight-refit-with-the-reshard-collective/",
     "date": "2026-11-06",
     "summary": "During reinforcement learning (RL) post-training, training trajectories are generated on the fly by running inference with the current policy model. For..."
-  },
-  {
-    "company": "NVIDIA",
-    "companySlug": "nvidia",
-    "title": "Speed Up Image Generation with FLUX 3 Image Klein on NVIDIA Blackwell GPUs",
-    "url": "https://developer.nvidia.com/blog/speed-up-image-generation-with-flux-3-image-klein-on-nvidia-blackwell-gpus/",
-    "date": "2026-11-06",
-    "summary": "When deploying diffusion models in design tools, image editors, and visual production workflows, developers must account for inference latency. Generating an..."
-  },
-  {
-    "company": "NVIDIA",
-    "companySlug": "nvidia",
-    "title": "Configure, Certify, and Operate Kubernetes GPU Clusters with NVIDIA DSX OS",
-    "url": "https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os/",
-    "date": "2026-11-05",
-    "summary": "One underperforming GPU can slow an entire distributed training job. The node may pass basic health checks and show normal utilization, leaving operators to..."
-  },
-  {
-    "company": "NVIDIA",
-    "companySlug": "nvidia",
-    "title": "Five Ways NVIDIA Co-Design Maximizes the Value of Every Byte in the AI Factory",
-    "url": "https://developer.nvidia.com/blog/five-ways-nvidia-co-design-maximizes-the-value-of-every-byte-in-the-ai-factory/",
-    "date": "2026-11-05",
-    "summary": "In an AI factory, high bandwidth memory (HBM)is the fastest, most expensive, and most contested memory tier. Every byte spent on a redundant weight copy, an..."
   }
 ]
