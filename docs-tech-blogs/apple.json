@@ -2,6 +2,38 @@
   {
     "company": "Apple",
     "companySlug": "apple",
+    "title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
+    "url": "https://machinelearning.apple.com/research/astra-bench",
+    "date": "2026-12-10",
+    "summary": "Next-generation AI must manage vast personal data, diverse tools, and multi-step reasoning, yet most benchmarks remain context-free and single-turn. We present ASTRA-bench (Assistant Skills in Tool-use, Reasoning &#x26;…"
+  },
+  {
+    "company": "Apple",
+    "companySlug": "apple",
+    "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+    "url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+    "date": "2026-12-10",
+    "summary": "Small language models rarely run production decisions because they trail large models without fine-tuning. Yet parameter count mainly limits knowledge and single-pass depth limits multi-step reasoning. For classification…"
+  },
+  {
+    "company": "Apple",
+    "companySlug": "apple",
+    "title": "A Unified Framework for Probability Estimation of Data-Dependent Events",
+    "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+    "date": "2026-12-10",
+    "summary": "We study the general problem of estimating D(G(S)), the probability that an unknown distribution D assigns to an event determined by a sample S of n i.i.d. draws from D through a known mapping G. The estimation algorithm…"
+  },
+  {
+    "company": "Apple",
+    "companySlug": "apple",
+    "title": "AI Agents Need Persistent Awareness, Not Just External Memory",
+    "url": "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
+    "date": "2026-12-09",
+    "summary": "Agentic AI systems are increasingly expected to operate over long horizons, yet current architectures lack a scalable mechanism for maintaining awareness of past interactions. We formalize awareness of the past as an age…"
+  },
+  {
+    "company": "Apple",
+    "companySlug": "apple",
     "title": "Rubrics as Privileged Information for Open-Ended Generation",
     "url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
     "date": "2026-12-07",
@@ -366,37 +398,5 @@
     "url": "https://machinelearning.apple.com/research/guide-language-flow",
     "date": "2026-09-23",
     "summary": "We introduce a new method to guide flow matching models. Our approach, which we call probe guidance, uses the frozen internal states of an existing diffusion model to construct a guidance signal. This works using a simil…"
-  },
-  {
-    "company": "Apple",
-    "companySlug": "apple",
-    "title": "Dynamically Scaled Activation Steering",
-    "url": "https://machinelearning.apple.com/research/dynamically-scaled-activation-steering",
-    "date": "2026-09-18",
-    "summary": "Activation steering has emerged as a powerful method for guiding the behavior of generative models towards desired outcomes such as toxicity mitigation. However, most existing methods apply interventions uniformly across…"
-  },
-  {
-    "company": "Apple",
-    "companySlug": "apple",
-    "title": "REVERSAL-BENCH: A Reversibility Axis and Reset Oracle for Measuring the Reset-Free RL Cliff",
-    "url": "https://machinelearning.apple.com/research/reversal-bench-rl-cliff",
-    "date": "2026-09-17",
-    "summary": "A central goal of autonomous reinforcement learning is continuous policy training without external resets. However, existing paradigms largely depend on underlying environmental reversibility, a property absent in real w…"
-  },
-  {
-    "company": "Apple",
-    "companySlug": "apple",
-    "title": "DACA-GRPO: Denoising-Aware Credit Assignment for Reinforcement Learning in Diffusion Language Models",
-    "url": "https://machinelearning.apple.com/research/denoising-aware-credit-assignment",
-    "date": "2026-09-16",
-    "summary": "Diffusion large language models are a compelling alternative to autoregressive models, yet existing RL methods for diffusion treat all denoising steps as equally important and rely on biased, high-variance likelihood est…"
-  },
-  {
-    "company": "Apple",
-    "companySlug": "apple",
-    "title": "Glyph: A Multi-Strategy Agentic System for Column Description and Sensitivity-Ontology Tagging of Enterprise Data Catalogs",
-    "url": "https://machinelearning.apple.com/research/glyph-column-description-tagging",
-    "date": "2026-09-16",
-    "summary": "Enterprise data lakes accumulate tables faster than human stewards can document or classify them, leaving columns with missing descriptions and unassigned governance labels. This documentation debt undermines data discov…"
   }
 ]

@@ -2,6 +2,30 @@
   {
     "company": "Cloudflare",
     "companySlug": "cloudflare",
+    "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+    "date": "2026-12-10",
+    "summary": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Be…"
+  },
+  {
+    "company": "Cloudflare",
+    "companySlug": "cloudflare",
+    "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+    "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+    "date": "2026-12-10",
+    "summary": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect."
+  },
+  {
+    "company": "Cloudflare",
+    "companySlug": "cloudflare",
+    "title": "What we learned from scaling Git to 40 million repos in 3 months",
+    "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+    "date": "2026-12-10",
+    "summary": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos."
+  },
+  {
+    "company": "Cloudflare",
+    "companySlug": "cloudflare",
     "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
     "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
     "date": "2026-12-09",
@@ -14,6 +38,14 @@
     "url": "https://blog.cloudflare.com/freedom-on-the-net/",
     "date": "2026-12-09",
     "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom o…"
+  },
+  {
+    "company": "Cloudflare",
+    "companySlug": "cloudflare",
+    "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+    "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+    "date": "2026-12-09",
+    "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale."
   },
   {
     "company": "Cloudflare",
@@ -366,37 +398,5 @@
     "url": "https://blog.cloudflare.com/programmable-gateway-dlp/",
     "date": "2026-10-15",
     "summary": "Cloudflare Gateway and Data Loss Prevention have inherited the flexibility and power of Cloudflare Workers through our full-stack integration with the Cloudflare Developer platform."
-  },
-  {
-    "company": "Cloudflare",
-    "companySlug": "cloudflare",
-    "title": "Inside Hyperdrive: How we solved a rare Hyperdrive MySQL caching bug",
-    "url": "https://blog.cloudflare.com/hyperdrive-mysql/",
-    "date": "2026-10-14",
-    "summary": "While adding MySQL support to Hyperdrive, we found a subtle protocol bug when caching query results. Here is how we tracked down a 0.001% rate error and made Hyperdrive MySQL generally available."
-  },
-  {
-    "company": "Cloudflare",
-    "companySlug": "cloudflare",
-    "title": "Yandex outage: Data shows that instead of going dark, malicious bots went on the move",
-    "url": "https://blog.cloudflare.com/yandex-outage/",
-    "date": "2026-10-14",
-    "summary": "When strikes hit Yandex data centers, many assumed Russian bot operations went dark. Cloudflare data reveals that while search crawling stopped, malicious bots simply migrated to other networks."
-  },
-  {
-    "company": "Cloudflare",
-    "companySlug": "cloudflare",
-    "title": "Under the hood, off the hot path: How D1 scales to millions of databases",
-    "url": "https://blog.cloudflare.com/d1-control-plane/",
-    "date": "2026-10-13",
-    "summary": "A deep dive into how D1 architected its control plane to scale and manage millions of databases, while keeping data plane query operations at the edge. We share guiding principles on how to build on the Developer Platfor…"
-  },
-  {
-    "company": "Cloudflare",
-    "companySlug": "cloudflare",
-    "title": "Rewinding the exponential: How we keep hardware usage down",
-    "url": "https://blog.cloudflare.com/rewinding-the-exponential/",
-    "date": "2026-10-13",
-    "summary": "Our strategies to optimize our data pipeline throughput without compromising data quality."
   }
 ]
