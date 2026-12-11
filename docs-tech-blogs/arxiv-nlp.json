@@ -2,401 +2,401 @@
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "ReDefiNER: Rule-Defined Named Entity Recognition",
-    "url": "https://arxiv.org/abs/2612.14592v1",
-    "date": "2026-12-09",
-    "summary": "In real-world entity extraction, the entity types, the span boundaries and the way overlapping types are resolved differ from one application to another, and they keep changing as the requirements change. In this work, w…"
+    "title": "SLEA: Shared Locality-Preserving Editing for All Languages",
+    "url": "https://arxiv.org/abs/2612.16371v1",
+    "date": "2026-12-10",
+    "summary": "Multilingual knowledge editing faces an efficacy-locality tradeoff that many prior methods move along rather than push forward: either to edit in every target language for higher language-wise efficacy, costing multiple…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Exact Request Reuse for Regression Testing in Retrieval-Augmented Generation",
-    "url": "https://arxiv.org/abs/2612.14597v1",
-    "date": "2026-12-09",
-    "summary": "A document update can make a previously correct answer obsolete even when a retrieval-augmented generation (RAG) system sends the generator exactly the same request. We evaluate a retesting procedure that rebuilds the po…"
+    "title": "CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?",
+    "url": "https://arxiv.org/abs/2612.16375v1",
+    "date": "2026-12-10",
+    "summary": "Hospitals are beginning to let AI agents answer their front-desk phone lines, yet there is no public way to check whether such agents book the right appointment, recognise an emergency hidden in a routine request, or ref…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Content-Stratified Evaluation of Adapted Neural-Codec TTS for Health Communication in Low Resource Languages",
-    "url": "https://arxiv.org/abs/2612.14602v1",
-    "date": "2026-12-09",
-    "summary": "We evaluate adapted OuteTTS and Qwen3-TTS for health communication in Hausa, Yoruba, Igbo, and Nigerian Pidgin. The study combines 525 blinded four-outcome pair judgments with 327 individual reviews of 200 content-strati…"
+    "title": "Thinking is Talking: Looped Transformers Natively Support Latent Communication",
+    "url": "https://arxiv.org/abs/2612.16395v1",
+    "date": "2026-12-10",
+    "summary": "Latent communication enables language models to exchange internal representations without natural language as an intermediary. In looped Transformers, the output of a computational module can serve as its own input in th…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents",
-    "url": "https://arxiv.org/abs/2612.14626v1",
-    "date": "2026-12-09",
-    "summary": "Long-term memory is essential for agents operating across extended interactions. Recent systems increasingly implement this capability through elaborate architectures, including graphs, hierarchies, operating-system abst…"
+    "title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
+    "url": "https://arxiv.org/abs/2612.16433v1",
+    "date": "2026-12-10",
+    "summary": "Public graphical user interface (GUI) agent benchmarks almost never test pixel memory, remembering how a visual item looked once off screen, so scores cannot tell when costly screenshots beat text. A task tests pixel mem…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Scaling Trajectory Evolution for Long-Horizon Search Agents",
-    "url": "https://arxiv.org/abs/2612.14636v1",
-    "date": "2026-12-09",
-    "summary": "Large language models increasingly act as long-horizon search agents that gather evidence and coordinate tool use over many interaction turns. Training these agents relies on high-quality interaction trajectories, common…"
+    "title": "Cross-Path Sub-Hierarchy Decoding with Negative Supervision for Hierarchical Text Classification",
+    "url": "https://arxiv.org/abs/2612.16435v1",
+    "date": "2026-12-10",
+    "summary": "Hierarchical Text Classification (HTC) assigns documents to labels organized in a tree- or DAG-structured hierarchy. Recent sub-hierarchy generation approaches improve scalability by operating on document-specific sub-hi…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Vectaix C1: Compact Bilingual Chemistry Reasoning, Calibrated Verification, and Budget-Optimal Multi-Model Fusion",
-    "url": "https://arxiv.org/abs/2612.14710v1",
-    "date": "2026-12-09",
-    "summary": "We introduce Vectaix C1, an open-weight family of compact English and Chinese chemistry reasoning models and calibrated verifiers spanning 0.75B to 8.95B parameters: Vectaix C1 Pro (8.95B), Vectaix C1 (4.21B), Vectaix C1…"
+    "title": "Lost in the Canvas: Suppress-Release Decoding Against Length-Induced Degeneration in Diffusion Language Models",
+    "url": "https://arxiv.org/abs/2612.16437v1",
+    "date": "2026-12-10",
+    "summary": "Diffusion language models (DLMs) generate text by iteratively denoising a masked sequence and committing tokens whose confidence exceeds a threshold. We find that, under confidence-based decoding, DLMs exhibit increasing…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Direct Mixture Optimization: Your Looped Language Model is Secretly a Finite Mixture Model",
-    "url": "https://arxiv.org/abs/2612.14712v1",
-    "date": "2026-12-09",
-    "summary": "Looped language models offer a natural way to allocate computation across tokens: one token can exit after a few recurrent steps while another continues looping. A learned exit head implicitly defines a distribution over…"
+    "title": "Outlier-Preserved Quantization for Speculative Decoding",
+    "url": "https://arxiv.org/abs/2612.16478v1",
+    "date": "2026-12-10",
+    "summary": "Quantizing a draft model reduces its execution cost but can lower speculative acceptance, offsetting the benefit of faster drafting. We propose OPQSpec, an acceptance-oriented quantization framework for speculative decod…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Verification of Thoughts: Leveraging Intermediate Thoughts for Unsupervised LLM Output Verification",
-    "url": "https://arxiv.org/abs/2612.14731v1",
-    "date": "2026-12-09",
-    "summary": "Verifying the factual accuracy of LLM-generated answers, particularly for complex questions involving multistep reasoning over structured data with implicit assumptions, remains challenging. Existing methods often rely o…"
+    "title": "Causal Decomposition of Loyalty Expression and Concealment in Language Models",
+    "url": "https://arxiv.org/abs/2612.16482v1",
+    "date": "2026-12-10",
+    "summary": "A model can behave one way in deployment and hide that behaviour when it is being audited. We study this in Qwen2.5-1.5B-Instruct by training three controlled model organisms on the same decision task: a clean model that…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "The Shelf Life of LLM Findings",
-    "url": "https://arxiv.org/abs/2612.14811v1",
-    "date": "2026-12-09",
-    "summary": "Published findings about large language models (LLMs) shape research, deployment decisions, and public perception about LLM capabilities. Empirical LLM research has often focused on characterizing specific failure modes…"
+    "title": "Rubric Decomposition and Text Grounding for Interpretable Educational Free-Text Scoring",
+    "url": "https://arxiv.org/abs/2612.16506v1",
+    "date": "2026-12-10",
+    "summary": "Interpretability is of paramount importance when it comes to models deployed for free-text scoring in educational contexts. Previous research has used LLMs as feature extractors to generate rubric-based feature represent…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Towards Training Compact Encoders on Large Language Model Annotated Labels to Check Disclosures in Financial Reports",
-    "url": "https://arxiv.org/abs/2612.14819v1",
-    "date": "2026-12-09",
-    "summary": "When auditors review the notes to a German annual financial statement, they check each statutory disclosure duty of the Commercial Code (HGB) against the text of the report. We describe a pipeline that uses large languag…"
+    "title": "ATLAS: Agenda Tracking and Linking through Adaptive Selection for Streaming Clinical Dialogues under Bounded Context",
+    "url": "https://arxiv.org/abs/2612.16521v1",
+    "date": "2026-12-10",
+    "summary": "Clinical conversations contain multiple concerns and questions that emerge, recur, and may remain unresolved. We introduce ATLAS (Agenda Tracking and Linking through Adaptive Selection), a streaming framework that update…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
-    "url": "https://arxiv.org/abs/2612.14829v1",
-    "date": "2026-12-09",
-    "summary": "Real-time voice agents are evolving from pure conversation to performing tasks for users during interaction, making it essential to sustain natural dialogue while long-running tasks execute. Recent frontend-backend dual-…"
+    "title": "M-Claw: Synthesizing High-Quality Multilingual Instruction Data through Expert-Guided Multi-Agent Collaboration",
+    "url": "https://arxiv.org/abs/2612.16525v1",
+    "date": "2026-12-10",
+    "summary": "Multilingual instruction tuning teaches large language models (LLMs) to follow requests in different languages. Because expert curation is costly, existing methods synthesize instruction data by machine-translating examp…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Linguistic Competence as Knowledge of Paradigms: Pattern-Structured Evaluation of LLMs",
-    "url": "https://arxiv.org/abs/2612.14835v1",
-    "date": "2026-12-09",
-    "summary": "Evaluation of linguistic competence in large language models often relies on binary acceptability judgments over minimal pairs, a single-bit piece of information that compresses behaviour and hides structure. We extend i…"
+    "title": "HopAlign: Test-Time Alignment of Intermediate Executions with Question Structure for Multi-Hop Question Answering",
+    "url": "https://arxiv.org/abs/2612.16573v1",
+    "date": "2026-12-10",
+    "summary": "Multi-hop question answering (MHQA) requires a sequence of dependent retrieval and reasoning decisions. However, an intermediate execution may correctly answer its query using retrieved evidence yet still fail to advance…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Information-Extraction Enhanced Retrieval-Augmented Generation for Input-Query Determination of Surgical Risk Calculation Tools",
-    "url": "https://arxiv.org/abs/2612.14857v1",
-    "date": "2026-12-09",
-    "summary": "It is inefficient and expensive to have clinicians manually pull information from electronic medical records (EMRs) and decide the inputs for systems like surgical risk calculators, such as extracting relevant informatio…"
+    "title": "Media Bias Across (European) Online News: A Large-Scale Automated Analysis",
+    "url": "https://arxiv.org/abs/2612.16636v1",
+    "date": "2026-12-10",
+    "summary": "How biased is the European online media landscape? Inspired by Ye and Skiena (2019), we assess media bias across news outlets, moving beyond the analysis of individual documents or news portals. We seeded a focused Web c…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Beyond the Cookie Theft: Topic Modelling for Stimulus-Agnostic CIU Derivation in Picture Description Tasks",
-    "url": "https://arxiv.org/abs/2612.14867v1",
-    "date": "2026-12-09",
-    "summary": "Early detection of dementia is constrained by limited healthcare resources. Speech analysis from picture description tasks offers a non-invasive, scalable tool for detecting cognitive decline. However, the widely used Co…"
+    "title": "Implicit Orthogonal Routing in LoRA Merging",
+    "url": "https://arxiv.org/abs/2612.16644v1",
+    "date": "2026-12-10",
+    "summary": "Low-Rank Adaptation (LoRA) makes it cheap to fine-tune a language model for many separate tasks, but serving all those adapters requires storing every adapter and routing each request. Merging them into one static LoRA r…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "What and How: A Content-Style Dual-View Framework for Machine-Revised Text Detection",
-    "url": "https://arxiv.org/abs/2612.14875v1",
-    "date": "2026-12-09",
-    "summary": "The widespread adoption of large language models (LLM) has led to a proliferation of machine-revised text-such as polished, expanded, or rewritten text-across diverse domains, posing serious threats to information integr…"
+    "title": "Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books",
+    "url": "https://arxiv.org/abs/2612.16674v1",
+    "date": "2026-12-10",
+    "summary": "Recursive Self-Improvement (RSI) seeks agents that rewrite their own code so that task gains strengthen future self-improvement. Standard evaluations track final task accuracy alone, leaving open whether an improved agen…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Alfa 1: Efficient Pretraining of a Small Bilingual Spanish/English Model",
-    "url": "https://arxiv.org/abs/2612.14880v1",
-    "date": "2026-12-09",
-    "summary": "We present Alfa 1, a ~520M-parameter language model trained from scratch (own tokenizer, corpus and recipe, no pre-existing weights) with Spanish as the main language of the corpus and a Llama/Qwen-style architecture (Ro…"
+    "title": "Under Insufficient Evidence, Decision Models Become Confidently Wrong, and a Decision Sink Fixes It",
+    "url": "https://arxiv.org/abs/2612.16699v1",
+    "date": "2026-12-10",
+    "summary": "Recently, foundational decision models have been proposed to be fast, cheap, and reliable alternatives to LLMs for cases requiring structured outputs. For any given question, decision models provide a probability score f…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Sparse Vocabulary-Grounded Representations for Lexical Semantics",
-    "url": "https://arxiv.org/abs/2612.14889v1",
-    "date": "2026-12-09",
-    "summary": "Contextualized encoders are the standard tool for deciding whether two usages of a word share a sense, but they answer in a latent space: we learn \\emph{that} two usages differ, never \\emph{in what terms}. We present \\te…"
+    "title": "LeanNTBench: A Lean 4 Benchmark of Textbook and Monograph Number Theory",
+    "url": "https://arxiv.org/abs/2612.16713v1",
+    "date": "2026-12-10",
+    "summary": "Evaluating mathematical reasoning within a single subject requires problems that span different mathematical objects, prerequisites, and proof methods. We introduce \\bench{}, a Lean~4 benchmark of 474 source-attributed p…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Leaving a Trait With TraitMark: Semantic Post-Hoc Text Watermarking",
-    "url": "https://arxiv.org/abs/2612.14891v1",
-    "date": "2026-12-09",
-    "summary": "Large language models have increased the need to mark AI-generated text to combat disinformation and other abuses. Watermarking generated text, however, solves only part of the problem, since not all language models are…"
+    "title": "Mitigating Numerical Hallucinations in LVLMs via Counting-Sensitive Visual Enhancement",
+    "url": "https://arxiv.org/abs/2612.16722v1",
+    "date": "2026-12-10",
+    "summary": "Large Vision-Language Models (LVLMs) rely on visual counting across many vision-language tasks, such as chart understanding, geometric reasoning, and multi-step visual reasoning. However, LVLMs still suffer from numerica…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "UNTRACE: Visual Analytics of Uncertainty Dynamics in LLM Reasoning Traces",
-    "url": "https://arxiv.org/abs/2612.14917v1",
-    "date": "2026-12-09",
-    "summary": "Large language models (LLMs) increasingly support decision-making in domains where transparency and reliability are critical. Existing approaches primarily characterise uncertainty at the output level or within individua…"
+    "title": "When Reasoning Overrides Seeing: Diagnosing Conflicts Between Visual Evidence and Reasoning Chains in Multimodal Judges",
+    "url": "https://arxiv.org/abs/2612.16726v1",
+    "date": "2026-12-10",
+    "summary": "Recent evaluation work provides vision-language model (VLM) judges with both an evaluated model's final answer and its accompanying reasoning chain, aiming to help judges detect errors that are hard to identify from the…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches",
-    "url": "https://arxiv.org/abs/2612.14920v1",
-    "date": "2026-12-09",
-    "summary": "Many organizations lack affordable legal expertise to review employment contracts for compliance, and manual review is slow and error-prone. To our knowledge, no prior work has addressed automated compliance checking of…"
+    "title": "When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation",
+    "url": "https://arxiv.org/abs/2612.16742v1",
+    "date": "2026-12-10",
+    "summary": "In industrial post-training, evaluation scores directly govern operational decisions: whether to collect data, revise a recipe, or deploy a checkpoint. We analyze four recurring measurement failure modes in a production…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Steering by Osmosis: Implicit LLM Behavior Steering through Context",
-    "url": "https://arxiv.org/abs/2612.14954v1",
-    "date": "2026-12-09",
-    "summary": "Recent work shows that training data can affect the behavior of a large language model (LLM) beyond their explicit content. We study whether seemingly unrelated in-context examples from general-purpose data can similarly…"
+    "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+    "url": "https://arxiv.org/abs/2612.16826v1",
+    "date": "2026-12-10",
+    "summary": "Benchmarks for tool-using agents should measure task performance, not fact recall, lenient grading, or luck with a working search engine. We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent task…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "A Scheme-based Formalism for Explainable Argumentation in Decision Support Systems",
-    "url": "https://arxiv.org/abs/2612.14968v1",
-    "date": "2026-12-09",
-    "summary": "AI-enabled decision support systems (DSSs) increasingly shape how we make decisions, yet their reasoning often remains opaque to the people who rely on them. This paper introduces a novel formalism within computational a…"
+    "title": "Cross-Measuring the Topics and Characters of Othello via Dynamic Networks",
+    "url": "https://arxiv.org/abs/2612.16836v1",
+    "date": "2026-12-10",
+    "summary": "Criticism of Othello has long been mainly organised around race and gender. A topic model of the descriptors attached to 351 interpretive articles in the MLA International Bibliography (1990-2026) shows that its nine mai…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents",
-    "url": "https://arxiv.org/abs/2612.14970v1",
-    "date": "2026-12-09",
-    "summary": "Most Speech-LLMs inject audio features into the language model's input embeddings (layer L=0) and train over thousands of hours of speech. We show that injecting just 3 to 8 layers deeper inside a frozen LLM is dramatica…"
+    "title": "Large Language Models in Historical Studies: From Short Answer Scoring to Subject Indexing",
+    "url": "https://arxiv.org/abs/2612.16875v1",
+    "date": "2026-12-10",
+    "summary": "Subject indexing is essential for accessing scholarly literature. Automating this process, however, remains challenging, especially in subject bibliographies characterized by large controlled vocabularies, sparse label d…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "When Does Joint Training Help Arabic Sarcasm, Sentiment, and Stance Detection?",
-    "url": "https://arxiv.org/abs/2612.14974v1",
-    "date": "2026-12-09",
-    "summary": "Arabic sarcasm, sentiment, and stance detection draw on the same dialects and data sources and have strongly correlated labels, making them natural candidates for joint training. We compare joint training with single-tas…"
+    "title": "Probe Hygiene: Same Hidden States, Opposite Probe Conclusions",
+    "url": "https://arxiv.org/abs/2612.16903v1",
+    "date": "2026-12-10",
+    "summary": "Linear probes are widely used to argue that a language model's hidden states encode a target property. This inference treats a favorable held-out score as a property of the hidden states, but the score also depends on th…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval",
-    "url": "https://arxiv.org/abs/2612.14996v1",
-    "date": "2026-12-09",
-    "summary": "Graph Retrieval-Augmented Generation (GraphRAG) facilitates multi-hop reasoning by exploiting relational structures among entities and passages. Recent advances in agentic RAG highlight the benefits of iterative retrieva…"
+    "title": "Improved Cross Tokenizer Distillation via Sequence Alignment Maximization",
+    "url": "https://arxiv.org/abs/2612.16905v1",
+    "date": "2026-12-10",
+    "summary": "Strong open-source LLMs are now widely available, creating demand for efficient, scalable cross-tokenizer knowledge distillation (CTKD). However, the effectiveness of cross-tokenizer distillation is fundamentally bottlen…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Latent Geometry Compression for Spatially Intelligent Multimodal LLMs",
-    "url": "https://arxiv.org/abs/2612.15037v1",
-    "date": "2026-12-09",
-    "summary": "Spatial intelligence remains a key weakness of Multimodal Large Language Models (MLLMs). Current solutions either couple the MLLM with a heavy 3D foundation model at inference, or supervise its visual tokens with frame-l…"
+    "title": "MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature",
+    "url": "https://arxiv.org/abs/2612.16907v1",
+    "date": "2026-12-10",
+    "summary": "We present MatScout, an evidence-grounded framework for retrieving and extracting quantitative materials properties from scientific literature. MatScout separates evidence acquisition, schema-guided extraction, aggregati…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "ROPE: Relational Orchestration of Parallel Evidence for Multi-Hop RAG",
-    "url": "https://arxiv.org/abs/2612.15038v1",
-    "date": "2026-12-09",
-    "summary": "Knowledge-graph-augmented RAG (KG-RAG) connects information across documents through entity--relation graphs, providing a natural mechanism for recovering evidence chains in multi-hop QA. However, existing KG-RAG methods…"
+    "title": "Benchmarking Discriminative Fine-Tuning vs. Generative In-Context Prompting for Nepali Named Entity Recognition on the EverestNER Corpus",
+    "url": "https://arxiv.org/abs/2612.16916v1",
+    "date": "2026-12-10",
+    "summary": "This study benchmarks specialized discriminative encoder models against generative Large Language Models (LLMs) for Named Entity Recognition (NER) in Nepali. Using a held-out EverestNER test partition ($N = 2,078$ senten…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Graph-Based Evidence Retrieval and System 1 Decisions for Insurance Question Answering in Persian and English",
-    "url": "https://arxiv.org/abs/2612.15075v1",
-    "date": "2026-12-09",
-    "summary": "Insurance question answering often requires combining coverage clauses, exclusions, and benefit tables. Building on prior work on cross-references in legal retrieval, we construct two evidence graphs for Iranian regulati…"
+    "title": "Cross-Lingual Parity in Candidate-Job Matching: Twin-Rank Evaluation of Multilingual Resume Retrieval",
+    "url": "https://arxiv.org/abs/2612.16923v1",
+    "date": "2026-12-10",
+    "summary": "When two resumes state the same skills and experience, the language they are written in should not change where the candidate ranks against an English job description. We call this property cross-lingual parity and test…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
-    "url": "https://arxiv.org/abs/2612.15097v1",
-    "date": "2026-12-09",
-    "summary": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B…"
+    "title": "CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models",
+    "url": "https://arxiv.org/abs/2612.16947v1",
+    "date": "2026-12-10",
+    "summary": "Comprehensively evaluating the diverse medical capabilities of large language models (LLMs) remains challenging, particularly in Chinese-language contexts. This study aims to develop a comprehensive Chinese medical bench…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "How Native Are Native Vision-Language Models?",
-    "url": "https://arxiv.org/abs/2612.15118v1",
-    "date": "2026-12-09",
-    "summary": "Native vision-language models (VLMs) feed image patches directly into a language model instead of using a separate vision encoder, but they still trail encoder-based VLMs. Efforts to close this gap mostly aim to make the…"
+    "title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+    "url": "https://arxiv.org/abs/2612.16953v1",
+    "date": "2026-12-10",
+    "summary": "Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinating via standardized APIs such as MCP and A2A. Prevailing agent communication protocol…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "A Survey on Representing Linguistic Style: Challenges and Opportunities",
-    "url": "https://arxiv.org/abs/2612.15124v1",
-    "date": "2026-12-09",
-    "summary": "Although representation learning has transformed semantic modeling in NLP, representations of linguistic style remain underexplored--partly due to conflicting definitions of style within and beyond NLP or unclear immedia…"
+    "title": "Can Coding Agents Build Search Engines?",
+    "url": "https://arxiv.org/abs/2612.16984v1",
+    "date": "2026-12-10",
+    "summary": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating codin…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Knowledge Access Control for Large Language Models: Foundations, Frameworks, and Techniques",
-    "url": "https://arxiv.org/abs/2612.15133v1",
-    "date": "2026-12-09",
-    "summary": "Large language models (LLMs) encode knowledge in shared parameters and may access external resources at inference time, complicating the identification and delineation of protected objects. Knowledge access control (KAC)…"
+    "title": "KEEPSIGN: Keeping Manual and Non-Manual Cues in 3D Sign Language Motion Through Occlusion and Blur",
+    "url": "https://arxiv.org/abs/2612.17011v1",
+    "date": "2026-12-10",
+    "summary": "Sign language models increasingly rely on 3D motion extracted from monocular video by general-purpose human mesh estimators. These estimators lose the handshape and the face, which carry lexical and grammatical meaning,…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice",
-    "url": "https://arxiv.org/abs/2612.15137v1",
-    "date": "2026-12-09",
-    "summary": "We introduce Atlas-Patent, a high-fidelity agentic search system that we developed and deployed to support complex, constraint-driven searches in patent practice. Here, fidelity goes beyond conventional retrieval precisi…"
+    "title": "LLM-Human Agreement in AES: A Meta-Analysis of Studies Using TOEFL11",
+    "url": "https://arxiv.org/abs/2612.17029v1",
+    "date": "2026-12-10",
+    "summary": "Reported agreement between large language model (LLM) scores and human ratings in automated essay scoring (AES) varies substantially across studies, which differ in educational contexts, writing tasks, datasets, scoring…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms",
-    "url": "https://arxiv.org/abs/2612.15175v1",
-    "date": "2026-12-09",
-    "summary": "Contrastive Language-Image Pre-training (CLIP) compares L2-normalized features, discarding their pre-normalized norms from cross-modal matching. These discarded norms, however, may still be informative; we observe that r…"
+    "title": "From Contrastive Embeddings to Generative Manifolds: Vocabulary-Free Output Heads for Small Language Models",
+    "url": "https://arxiv.org/abs/2612.17062v1",
+    "date": "2026-12-10",
+    "summary": "Small Language Models (SLMs) with large word vocabularies spend 50%-94% of parameters on learned embedding and unembedding matrices (V x d), inflating footprints and starving rare tail words. We introduce IsoLM (Isotropi…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "CoSTA: Conversation State-Aware Routing for Multi-Turn Assistants",
-    "url": "https://arxiv.org/abs/2612.15189v1",
-    "date": "2026-12-09",
-    "summary": "Language-model routing must match model capabilities to task demands that may be unclear from the latest user message in multi-turn conversations. We introduce CoSTA (Conversation State-aware Tier Assignment), which uses…"
+    "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+    "url": "https://arxiv.org/abs/2612.17084v1",
+    "date": "2026-12-10",
+    "summary": "A transformer's key-value (KV) cache grows with every token it reads, so long context is usually paid for with memory, with retraining, or with a retrieval pipeline outside the model. We evaluate Semantic Gravity Fields…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "PacìMT: Advancing Machine Translation for Underserved Eastern Lombard",
-    "url": "https://arxiv.org/abs/2612.15190v1",
-    "date": "2026-12-09",
-    "summary": "Eastern Lombard has almost no parallel data and no translation system of its own, and current LLMs do not write it reliably. We build Pac{ì}MT, the first Italian-to-Eastern Lombard machine translation models, from few, r…"
+    "title": "Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments",
+    "url": "https://arxiv.org/abs/2612.17109v1",
+    "date": "2026-12-10",
+    "summary": "We present our system for the GermEval 2025 Shared Task on Candy Speech Detection, which focuses on identifying and categorizing positive expressions in German YouTube comments. To address the task, we apply a Retrieval-…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs",
-    "url": "https://arxiv.org/abs/2612.15217v1",
-    "date": "2026-12-09",
-    "summary": "Before LLM-based agents can safely operate and configure operational technology (OT) devices, we need to measure their baseline knowledge about those devices from their training data alone. Existing benchmarks use closel…"
+    "title": "Disentangled Deepfake Source Verification: Unified Formulation and Hyperbolic Embedding Framework",
+    "url": "https://arxiv.org/abs/2612.17114v1",
+    "date": "2026-12-10",
+    "summary": "Speech deepfake source verification aims to determine whether two synthetic utterances share the same source generator. Existing systems assume that learned source embeddings are independent of speaker and language, but…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
-    "url": "https://arxiv.org/abs/2612.15249v1",
-    "date": "2026-12-09",
-    "summary": "Recursive self-improvement allows agents to automate part of harness design by revising the software that governs how they act. Testing candidate edits across tasks requires repeated model calls and environment interacti…"
+    "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+    "url": "https://arxiv.org/abs/2612.17119v1",
+    "date": "2026-12-10",
+    "summary": "Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge. Rece…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
-    "url": "https://arxiv.org/abs/2612.15271v1",
-    "date": "2026-12-09",
-    "summary": "An agent can get every tool call right and still fail the job. Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafting documents, yet ex…"
+    "title": "When Can One Medical Term Stand for Another?Sense and Substitution in a Language Model Audit of WHO-MeSH Pairs",
+    "url": "https://arxiv.org/abs/2612.17121v1",
+    "date": "2026-12-10",
+    "summary": "Whether one medical term can stand for another depends on the reading a passage supports. We formalize substitution on a specified reading, distinguish ontological collapse (conflating referents) from qualification erasu…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "What's in a Sign Token? Designing Motion Tokens for Multilingual Sign Language Generation",
-    "url": "https://arxiv.org/abs/2612.15280v1",
-    "date": "2026-12-09",
-    "summary": "Token-based Sign Language Generation (SLG) translates text into discrete codes of 3D sign motion with a language model, so the tokens bound what it can sign. Detailed tokens keep the handshapes and facial expressions tha…"
+    "title": "When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate",
+    "url": "https://arxiv.org/abs/2612.17122v1",
+    "date": "2026-12-10",
+    "summary": "Safety evaluation typically asks whether an AI system responds safely to a harmful user input. For agents that interact with users over many turns, a response can also shape the interaction that follows. We study this pr…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "How blind is blind review? Evaluating techniques for deanonymizing reviews",
-    "url": "https://arxiv.org/abs/2612.15282v1",
-    "date": "2026-12-09",
-    "summary": "In this work, we perform authorship attribution on a dataset of paper reviews to reveal reviewer identities. We use a combination of analyzing citations in the review, review embeddings, and LLM queries in order to ident…"
+    "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+    "url": "https://arxiv.org/abs/2612.17171v1",
+    "date": "2026-12-10",
+    "summary": "Automatic harness evolution improves LLM agents by editing the prompts, tools, memory, and control logic around a frozen model. Each round uses failed trajectories to guide edits and tests whether those edits help, but t…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Can a Language Model Lose Its Global Workspace Without Changing Its Behavior?",
-    "url": "https://arxiv.org/abs/2612.15303v1",
-    "date": "2026-12-09",
-    "summary": "Recent research revealed signs of a global workspace within Claude. Global workspace theory says this is where information enters consciousness. In humans, it judges consciousness from brain activity, and experiments tes…"
+    "title": "Benchmark Gains in End-of-Turn Detection Only Partly Transfer: Seven Training Sources Tested on Independent Calls",
+    "url": "https://arxiv.org/abs/2612.17185v1",
+    "date": "2026-12-10",
+    "summary": "End-of-turn detectors decide when a caller has finished speaking. We train one architecture, a fine-tuned Whisper-tiny encoder fused with the Smart Turn v3.2 score, on seven sources (eot-bench's own calls in other langua…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
-    "url": "https://arxiv.org/abs/2612.15336v1",
-    "date": "2026-12-09",
-    "summary": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared multimodal forward st…"
+    "title": "Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models",
+    "url": "https://arxiv.org/abs/2612.17189v1",
+    "date": "2026-12-10",
+    "summary": "Layer pruning provides direct wall-clock acceleration for Large Language Models (LLMs), but existing methods typically rely on a single evaluation metric---such as loss sensitivity, cosine similarity, or perplexity---to…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
-    "url": "https://arxiv.org/abs/2612.15368v1",
-    "date": "2026-12-09",
-    "summary": "Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified…"
+    "title": "Finding and Reading the Right Evidence: Choquet Fusion and Question-Gated Evidence Spotlighting for Domain-Specific Question Answering",
+    "url": "https://arxiv.org/abs/2612.17191v1",
+    "date": "2026-12-10",
+    "summary": "We describe our solution to the IEEE CIS challenge on domain-specific question answering, where every team uses the same 32-billion-parameter language model on one GPU within one hour. Once retrieval placed the deciding…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
-    "url": "https://arxiv.org/abs/2612.15369v1",
-    "date": "2026-12-09",
-    "summary": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, a…"
+    "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
+    "url": "https://arxiv.org/abs/2612.17253v1",
+    "date": "2026-12-10",
+    "summary": "This paper describes the Axiom team's system submission for Task 3 - mReDDIT at the HASOC 2026 shared task. We model the problem as two decoupled sequence classification tasks utilizing language-specific foundational enc…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
-    "url": "https://arxiv.org/abs/2612.15402v1",
-    "date": "2026-12-09",
-    "summary": "Cross-lingual representation alignment aims to improve large language model (LLM) performance in low-resource languages by encoding semantically equivalent inputs similarly across languages. This approach is motivated by…"
+    "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+    "url": "https://arxiv.org/abs/2612.17256v1",
+    "date": "2026-12-10",
+    "summary": "Evaluating an LLM often involves sampling multiple responses to the same task. Because generations from the same task tend to be clustered, they should not be treated as independent experimental units. More generations r…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "When English Says Only \"You\": Script and Social Register in LLM Generation",
-    "url": "https://arxiv.org/abs/2612.15419v1",
-    "date": "2026-12-09",
-    "summary": "Does requesting Latin-script romanization change the address register an LLM chooses when translating English \"you\"? We test eight models from five vendors on seven languages, with 242 message frames in three social cont…"
+    "title": "Combinatorial grammar without lexical conservation in the Voynich codex",
+    "url": "https://arxiv.org/abs/2612.17262v1",
+    "date": "2026-12-10",
+    "summary": "The early-fifteenth-century Voynich manuscript (Yale University, Beinecke MS 408) contains roughly 38,000 words written in an undeciphered script across botanical, astronomical, anatomical and recipe folios. Although fiv…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Can Language Models Learn from Failures Alone at Test Time?",
-    "url": "https://arxiv.org/abs/2612.15433v1",
-    "date": "2026-12-09",
-    "summary": "Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often oper…"
+    "title": "Intervened partial replay for multi-turn agent trajectory repair",
+    "url": "https://arxiv.org/abs/2612.17271v1",
+    "date": "2026-12-10",
+    "summary": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Training LLMs to Guide Research by Studying AI Research Papers",
-    "url": "https://arxiv.org/abs/2612.15445v1",
-    "date": "2026-12-09",
-    "summary": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a me…"
+    "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+    "url": "https://arxiv.org/abs/2612.17287v1",
+    "date": "2026-12-10",
+    "summary": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easil…"
   },
   {
     "company": "arXiv · NLP",
     "companySlug": "arxiv-nlp",
-    "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-    "url": "https://arxiv.org/abs/2612.15491v1",
-    "date": "2026-12-09",
-    "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However,…"
+    "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+    "url": "https://arxiv.org/abs/2612.17319v1",
+    "date": "2026-12-10",
+    "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been repo…"
   }
 ]
