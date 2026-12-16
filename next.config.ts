@@ -3,6 +3,9 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   // Emit a self-contained server bundle (.next/standalone) for a small Docker image.
   output: "standalone",
+  experimental: {
+    agentUpgrade: "security",
+  },
   async redirects() {
     return [{ source: "/tech-blogs/page/1", destination: "/tech-blogs", permanent: true }];
   },
