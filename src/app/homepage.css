@@ -42,6 +42,11 @@
 .portfolio-home .post-title-link:hover, .portfolio-home .book-title-link:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
 .portfolio-home .post-meta { font-family: var(--font-body); font-size: var(--text-home-meta); gap: var(--space-md); margin-top: var(--space-lg); }
 .portfolio-home .writing-feature .post-meta { grid-column: 1; }
+.portfolio-home .writing-feature > .text-link { grid-column: 1; margin-top: var(--space-lg); justify-self: start; }
+@media (min-width: 900px) {
+  .portfolio-home .writing-feature:has(> .text-link) > p { grid-column: 2; grid-row: 1; margin-top: var(--space-zero); }
+  .portfolio-home .writing-feature > .text-link { grid-column: 2; grid-row: 2; }
+}
 .portfolio-home .writing-feature > p { grid-column: 1; font-size: var(--text-home-body); line-height: 1.65; margin-top: var(--space-lg); max-width: 55ch; }
 .portfolio-home .command-trace { grid-column: 2; grid-row: 1 / 5; display: block; margin: var(--space-zero); min-height: 320px; padding: var(--space-xl); border: 0; border-radius: var(--home-radius); background: var(--muted); font-size: var(--text-home-body); line-height: 1.4; }
 .portfolio-home .command-trace code { font-size: var(--text-home-item); line-height: 1.2; }

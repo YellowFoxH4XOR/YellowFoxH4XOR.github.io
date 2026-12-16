@@ -37,7 +37,12 @@ try {
   }
 
   await page.goto(base, { waitUntil: "networkidle" });
-  const traceHref = await page.locator(".command-trace").getAttribute("href");
+  const feature = page.locator(".writing-feature");
+  const featuredHref = await feature.locator(".post-title-link").getAttribute("href");
+  const featuredTitle = await feature.locator("h3").innerText();
+  const hasTrace = featuredHref === "/blog/how-dragonfly-outruns-redis";
+  const actionHref = await feature.locator(hasTrace ? ".command-trace" : ".text-link").getAttribute("href");
+  assert.equal(new URL(actionHref, base).pathname, featuredHref, "Featured action opens the advertised essay");
   const portrait = page.locator(".portrait img");
   const portraitBefore = await portrait.boundingBox();
   await portrait.hover();
@@ -96,9 +101,13 @@ try {
     assert.equal(response.status(), 200, `${href} preserved`);
     assert.equal(await page.locator("h1").count(), 1);
   }
-  await page.goto(base + traceHref, { waitUntil: "domcontentloaded" });
-  const traceId = new URL(base + traceHref).hash.slice(1);
-  assert.ok(traceId && await page.evaluate((id) => !!document.getElementById(id), decodeURIComponent(traceId)), "Homepage command trace targets a real heading");
+  assert.equal(featuredHref, articleLinks[0], "The homepage features the newest essay in the archive");
+  await page.goto(new URL(actionHref, base).href, { waitUntil: "domcontentloaded" });
+  assert.equal(await page.locator("h1").innerText(), featuredTitle);
+  if (hasTrace) {
+    const traceId = new URL(actionHref, base).hash.slice(1);
+    assert.ok(traceId && await page.evaluate((id) => !!document.getElementById(id), decodeURIComponent(traceId)), "Homepage command trace targets a real heading");
+  }
   await page.waitForLoadState("networkidle");
   await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
   await page.waitForFunction(() => document.querySelector('[role="progressbar"]').getAttribute("aria-valuenow") === "100");

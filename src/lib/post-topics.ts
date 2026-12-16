@@ -21,6 +21,8 @@ export function matchesTopic(tags: string[], topic: string) {
 
 export function postCategory(tags: string[]) {
   if (matchesTopic(tags, "ai")) return "AI infrastructure";
+  if (tags.includes("macos")) return "macOS engineering";
+  if (tags.includes("devops")) return "Deployment";
   if (matchesTopic(tags, "systems")) return "Distributed systems";
   return "Python & Go";
 }
