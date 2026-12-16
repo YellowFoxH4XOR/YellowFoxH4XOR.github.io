@@ -2,7 +2,7 @@ name: Search visibility
 on:
   push:
     branches: [main]
-    paths: ['content/**', 'docs-tech-blogs/**', 'public/**', 'src/**', 'Dockerfile']
+    paths: ['content/**', 'docs-tech-blogs/**', 'public/**', 'src/**', 'Dockerfile', '.github/actions/discovery/**', '.github/workflows/discovery.yml']
   schedule:
     - cron: '27 7 * * 1'
   workflow_dispatch:
@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - uses: ./.github/actions/discovery

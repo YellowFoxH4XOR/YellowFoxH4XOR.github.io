@@ -24,18 +24,25 @@ def fetch(url):
 
 
 def wait_for_release(origin, revision):
-    # Coolify builds asynchronously. Never submit an old revision after a failed push.
+    # During Coolify's rolling swap both containers can serve traffic. Require
+    # consistent responses for longer than a Docker health check interval.
     deadline = time.monotonic() + 600
-    while True:
+    stable_since = None
+    while time.monotonic() < deadline:
         try:
-            if fetch(f'{origin}/site-revision.txt?v={revision}').strip() == revision:
-                return
+            marker = fetch(f'{origin}/site-revision.txt?probe={time.time_ns()}').strip()
         except HTTPError as error:
-            if error.code != 404:
+            if error.code not in (404, 502, 503, 504):
                 raise
-        if time.monotonic() >= deadline:
-            raise TimeoutError(f'{origin} did not publish the expected site revision')
+            marker = None
+        if marker != revision:
+            stable_since = None
+        elif stable_since is None:
+            stable_since = time.monotonic()
+        elif time.monotonic() - stable_since >= 45:
+            return
         time.sleep(15)
+    raise TimeoutError(f'{origin} did not stabilize on {revision}')
 
 
 class Page(HTMLParser):
@@ -112,7 +119,7 @@ def submit(host, urls):
 def main(host, revision):
     origin = f'https://{host}'
     release = os.environ['GITHUB_REF'] == 'refs/heads/main' and os.environ['GITHUB_EVENT_NAME'] in ('push', 'workflow_dispatch')
-    suffix = f'?v={revision}' if release else ''
+    suffix = f'?v={revision}-{time.time_ns()}' if release else ''
     print(f'## Search visibility: {host}\n')
     if release:
         wait_for_release(origin, revision)

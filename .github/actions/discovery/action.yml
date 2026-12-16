@@ -3,7 +3,7 @@ description: Audit production SEO and notify participating search engines of cha
 runs:
   using: composite
   steps:
-    - uses: actions/cache@v4
+    - uses: actions/cache@v6
       with:
         path: .discovery.json
         key: discovery-v1-${{ inputs.host }}-${{ github.run_id }}-${{ github.run_attempt }}
