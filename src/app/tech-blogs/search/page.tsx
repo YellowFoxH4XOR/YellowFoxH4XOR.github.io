@@ -29,11 +29,17 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
   const state = await getSearch(searchParams);
   const sourceName = state.companies.find((company) => company.slug === state.source)?.name;
   const subject = [state.query ? `“${state.query}”` : "", sourceName ?? ""].filter(Boolean).join(" · ");
-  return pageMetadata(
-    `${subject} — Reading Room${state.page > 1 ? ` — Page ${state.page}` : ""}`,
-    `Browse ${state.totalResults} matching engineering and AI research articles${sourceName ? ` from ${sourceName}` : ""}${state.query ? ` for “${state.query}”` : ""}. Page ${state.page} of ${state.totalPages}, with excerpts and original-source links.`,
-    state.path,
-  );
+  return {
+    ...pageMetadata(
+      `${subject} — Reading Room${state.page > 1 ? ` — Page ${state.page}` : ""}`,
+      `Browse ${state.totalResults} matching engineering and AI research articles${sourceName ? ` from ${sourceName}` : ""}${state.query ? ` for “${state.query}”` : ""}. Page ${state.page} of ${state.totalPages}, with excerpts and original-source links.`,
+      state.path,
+    ),
+    robots: {
+      index: false,
+      follow: true,
+    },
+  };
 }
 
 export default async function TechBlogSearchPage({ searchParams }: Props) {

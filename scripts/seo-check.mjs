@@ -150,6 +150,23 @@ try {
     for (const hash of hashes) assert.ok(document.ids.includes(hash), `${route}#${hash} targets an actual element`);
   }
   const snapshotEntries = fs.readdirSync("docs-tech-blogs").filter((file) => file.endsWith(".json")).flatMap((file) => JSON.parse(fs.readFileSync(`docs-tech-blogs/${file}`, "utf8")));
+  const totalArchivePages = Math.max(1, Math.ceil(snapshotEntries.length / 50));
+  for (let p = 2; p <= totalArchivePages; p++) {
+    const route = `/tech-blogs/page/${p}`;
+    const response = await context.request.get(base + route);
+    assert.equal(response.status(), 200, `${route} renders`);
+    const html = await response.text();
+    const pageData = await page.evaluate((source) => {
+      const doc = new DOMParser().parseFromString(source, "text/html");
+      return {
+        robots: doc.querySelector('meta[name="robots"]')?.getAttribute("content") ?? "",
+        feedEntries: [...doc.querySelectorAll("a.defer-offscreen")].map((link) => ({ url: link.getAttribute("href"), source: link.getAttribute("data-source") })),
+      };
+    }, html);
+    assert.match(pageData.robots, /noindex/, `${route} sets noindex to preserve crawl budget for first-party essays`);
+    assert.doesNotMatch(pageData.robots, /nofollow/, `${route} keeps links followable`);
+    archiveEntries.push(...pageData.feedEntries.map((entry) => `${entry.source}:${entry.url}`));
+  }
   assert.deepEqual(archiveEntries.sort(), snapshotEntries.map((entry) => `${entry.companySlug}:${entry.url}`).sort(), "Every external article appears exactly once across crawlable archive pages");
   const searchPages = [];
   for (const route of ["/tech-blogs/search?q=AI", "/tech-blogs/search?q=AI&page=2"]) {

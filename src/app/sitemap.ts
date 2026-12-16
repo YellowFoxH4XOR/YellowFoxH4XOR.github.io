@@ -1,31 +1,28 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 import { getAllPosts } from "@/lib/blog";
-import { getAllTechBlogs } from "@/lib/tech-blogs";
-import { techBlogArchivePath, techBlogPageCount } from "@/lib/tech-blog-pagination";
 
-// Generated at /sitemap.xml. Lists every static route plus one entry per blog
-// post so crawlers can discover new posts. Do not claim a modification date
-// unless the content model tracks actual edits.
+// Generated at /sitemap.xml. Lists every primary static route plus one entry
+// per original blog post so search engines focus crawl budget and authority on
+// first-party content rather than paginated external feed pages.
 export default function sitemap(): MetadataRoute.Sitemap {
+  const posts = getAllPosts();
+  const latestPostDate = posts[0]?.date;
+
   const staticRoutes: MetadataRoute.Sitemap = [
-    { url: site.url, changeFrequency: "weekly", priority: 1 },
-    { url: `${site.url}/blog`, changeFrequency: "weekly", priority: 0.9 },
+    { url: site.url, ...(latestPostDate ? { lastModified: latestPostDate } : {}), changeFrequency: "weekly", priority: 1 },
+    { url: `${site.url}/blog`, ...(latestPostDate ? { lastModified: latestPostDate } : {}), changeFrequency: "weekly", priority: 0.9 },
     { url: `${site.url}/tech-blogs`, changeFrequency: "daily", priority: 0.8 },
     { url: `${site.url}/bookshelf`, changeFrequency: "monthly", priority: 0.6 },
     { url: `${site.url}/resume`, changeFrequency: "monthly", priority: 0.7 },
   ];
 
-  const postRoutes: MetadataRoute.Sitemap = getAllPosts().map((post) => ({
+  const postRoutes: MetadataRoute.Sitemap = posts.map((post) => ({
     url: `${site.url}/blog/${post.slug}`,
+    lastModified: post.date,
     changeFrequency: "yearly",
     priority: 0.8,
   }));
 
-  const archiveRoutes = Array.from({ length: techBlogPageCount(getAllTechBlogs().length) - 1 }, (_, index) => ({
-    url: `${site.url}${techBlogArchivePath(index + 2)}`,
-    changeFrequency: "daily" as const,
-  }));
-
-  return [...staticRoutes, ...postRoutes, ...archiveRoutes];
+  return [...staticRoutes, ...postRoutes];
 }
