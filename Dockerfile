@@ -14,6 +14,8 @@ COPY . .
 ENV NEXT_TELEMETRY_DISABLED=1
 ARG NEXT_PUBLIC_SITE_URL
 ENV NEXT_PUBLIC_SITE_URL=$NEXT_PUBLIC_SITE_URL
+# Match the deployed content to the checkout before notifying search engines.
+RUN find src public content docs-tech-blogs -type f -print0 | xargs -0 sha256sum | LC_ALL=C sort | sha256sum | cut -c1-64 > /tmp/revision && mv /tmp/revision public/site-revision.txt
 RUN npm run build
 
 # ---- runner: minimal image that serves the standalone server ----

@@ -1,0 +1,25 @@
+name: Search visibility
+on:
+  push:
+    branches: [main]
+    paths: ['content/**', 'docs-tech-blogs/**', 'public/**', 'src/**', 'Dockerfile']
+  schedule:
+    - cron: '27 7 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: discovery-${{ github.event_name == 'schedule' && 'weekly' || 'release' }}
+  cancel-in-progress: true
+jobs:
+  discovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/discovery
+        with:
+          host: akshatkatiyar.com

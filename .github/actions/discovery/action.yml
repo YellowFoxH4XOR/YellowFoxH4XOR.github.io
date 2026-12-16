@@ -1,0 +1,23 @@
+name: Check public pages and notify IndexNow
+description: Audit production SEO and notify participating search engines of changed pages
+runs:
+  using: composite
+  steps:
+    - uses: actions/cache@v4
+      with:
+        path: .discovery.json
+        key: discovery-v1-${{ inputs.host }}-${{ github.run_id }}-${{ github.run_attempt }}
+        restore-keys: discovery-v1-${{ inputs.host }}-
+    - name: Audit the sitemap and report changed pages
+      shell: bash
+      env:
+        SITE_HOST: ${{ inputs.host }}
+      run: |
+        dirs=(src public)
+        if [[ -d content ]]; then dirs+=(content docs-tech-blogs); fi
+        revision=$(find "${dirs[@]}" -type f -print0 | xargs -0 sha256sum | LC_ALL=C sort | sha256sum | cut -c1-64)
+        python3 "$GITHUB_ACTION_PATH/discovery.py" "$SITE_HOST" "$revision" >> "$GITHUB_STEP_SUMMARY"
+inputs:
+  host:
+    required: true
+    description: Canonical production host
