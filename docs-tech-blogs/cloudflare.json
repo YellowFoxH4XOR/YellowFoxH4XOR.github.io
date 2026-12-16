@@ -2,6 +2,30 @@
   {
     "company": "Cloudflare",
     "companySlug": "cloudflare",
+    "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+    "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+    "date": "2026-12-16",
+    "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed."
+  },
+  {
+    "company": "Cloudflare",
+    "companySlug": "cloudflare",
+    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+    "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "date": "2026-12-16",
+    "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies."
+  },
+  {
+    "company": "Cloudflare",
+    "companySlug": "cloudflare",
+    "title": "A year in milliseconds: 2026 Radar Year in Review",
+    "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+    "date": "2026-12-16",
+    "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026."
+  },
+  {
+    "company": "Cloudflare",
+    "companySlug": "cloudflare",
     "title": "Programmable Flow Protection is now generally available",
     "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
     "date": "2026-12-14",
@@ -374,29 +398,5 @@
     "url": "https://blog.cloudflare.com/typescript-rust-port/",
     "date": "2026-10-20",
     "summary": "Cloudflare is collaborating on tsrs, a Rust port of TypeScript that is up to 8x faster and uses 70% less memory."
-  },
-  {
-    "company": "Cloudflare",
-    "companySlug": "cloudflare",
-    "title": "Introducing Clairic, a new System One class of extraction models",
-    "url": "https://blog.cloudflare.com/clairic-extraction-model/",
-    "date": "2026-10-19",
-    "summary": "Clairic is a new model from Cloudflare that is a System One extraction modeI, capable of extracting, computing, estimating, and forecasting data from unstructured inputs."
-  },
-  {
-    "company": "Cloudflare",
-    "companySlug": "cloudflare",
-    "title": "Cutting our inference bill by 68% by being obsessive about optimization",
-    "url": "https://blog.cloudflare.com/obsessive-inference-optimization/",
-    "date": "2026-10-19",
-    "summary": "When our AI code reviewer's cost per run doubled, we dug into the token usage to find out why. Learn how we used prompt caching and intelligent model routing to slash our inference bill by 68% while speeding up reviews."
-  },
-  {
-    "company": "Cloudflare",
-    "companySlug": "cloudflare",
-    "title": "Beyond the patch: Protecting your NetScaler gateway against future vulnerabilities",
-    "url": "https://blog.cloudflare.com/protect-your-netscaler-gateway/",
-    "date": "2026-10-19",
-    "summary": "CVE-2026-88771 lets attackers run commands on NetScaler Gateway before anyone signs in. Patching takes time most teams don't have, so the sign-in decision has to move in front of the vulnerable code."
   }
 ]
