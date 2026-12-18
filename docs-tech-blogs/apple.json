@@ -2,6 +2,22 @@
   {
     "company": "Apple",
     "companySlug": "apple",
+    "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
+    "url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+    "date": "2026-12-17",
+    "summary": "Mixture-of-Experts (MoE) models are increasingly deployed alongside Speculative Decoding (SD) to accelerate inference, but combining the two is challenging. SD improves the inference speed of dense models by verifying gr…"
+  },
+  {
+    "company": "Apple",
+    "companySlug": "apple",
+    "title": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
+    "url": "https://machinelearning.apple.com/research/relevance-gated-personalization",
+    "date": "2026-12-17",
+    "summary": "Music search queries are often ambiguous: “red” could be a song, an album, or an artist, depending on the user’s intent. We present a relevance-gated personalization mechanism for Apple Music search. A lightweight user e…"
+  },
+  {
+    "company": "Apple",
+    "companySlug": "apple",
     "title": "PhotoPeel: Decomposing Photos into Multiple Layers",
     "url": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
     "date": "2026-12-16",
@@ -382,21 +398,5 @@
     "url": "https://machinelearning.apple.com/research/federated-variational-inequalities",
     "date": "2026-09-28",
     "summary": "In this paper, we study federated optimization for solving stochastic variational inequalities (VIs), a problem that has attracted growing attention in recent years. Despite substantial progress, a significant gap remain…"
-  },
-  {
-    "company": "Apple",
-    "companySlug": "apple",
-    "title": "Compressing Streaming Neural Audio Encoders via Latent-Space Distillation",
-    "url": "https://machinelearning.apple.com/research/latent-space-distillation",
-    "date": "2026-09-24",
-    "summary": "System-wide Dictation on Apple devices runs entirely on-device, and the speech it transcribes reaches the foundation model through a tokenizer: an encoder that maps short windows of waveform onto the representation the l…"
-  },
-  {
-    "company": "Apple",
-    "companySlug": "apple",
-    "title": "A Practical Recipe for Semi-Supervised Federated ASR: Online Pseudo-Labels with Server Update Stabilization",
-    "url": "https://machinelearning.apple.com/research/practical-recipe-federated-asr",
-    "date": "2026-09-24",
-    "summary": "Semi-supervised federated learning (SSFL) trains models on clients’ unlabeled data using a teacher to generate pseudo-labels, with a small labeled seed dataset on the server. Automatic Speech Recognition (ASR) is particu…"
   }
 ]

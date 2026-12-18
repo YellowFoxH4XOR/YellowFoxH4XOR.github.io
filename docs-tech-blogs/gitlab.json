@@ -2,6 +2,46 @@
   {
     "company": "GitLab",
     "companySlug": "gitlab",
+    "title": "Find and remove risky agent skills with Skill Analyzer",
+    "url": "https://about.gitlab.com/blog/agent-skill-scanning/",
+    "date": "2026-12-17",
+    "summary": "In agentic development, you decide what your coding agents can access, and agent skill files (SKILL.md) tell them what to do with it. If a skill has malicious instructions such as prompt injection, credential exfiltratio…"
+  },
+  {
+    "company": "GitLab",
+    "companySlug": "gitlab",
+    "title": "Go beyond the diff to catch breaking changes before they merge",
+    "url": "https://about.gitlab.com/blog/code-review-lite-and-standard/",
+    "date": "2026-12-17",
+    "summary": "As teams write more code with AI agents, more merge requests reach review every day, and AI code review gives each one a first pass. Most AI code reviews focus on the diff. That catches problems in the lines that changed…"
+  },
+  {
+    "company": "GitLab",
+    "companySlug": "gitlab",
+    "title": "Cap daily AI spend so no one day or person maxes out your budget",
+    "url": "https://about.gitlab.com/blog/gitlab-credits-cost-controls/",
+    "date": "2026-12-17",
+    "summary": "You pay for AI agents as they work, but agentic work is uneven. One developer refactoring a large codebase with an agent can spend more in an afternoon than a teammate does in a week. With a shared monthly budget, one pe…"
+  },
+  {
+    "company": "GitLab",
+    "companySlug": "gitlab",
+    "title": "GitLab Secret Scanning: Redesigned for speed, accuracy, and coverage",
+    "url": "https://about.gitlab.com/blog/gitlab-secret-scanning/",
+    "date": "2026-12-17",
+    "summary": "More agentic development means more potential to leak secrets, which might be overlooked during manual review. In a recent study of 4,022 agent-generated pull requests , reviewers and bots missed four out of five hard-co…"
+  },
+  {
+    "company": "GitLab",
+    "companySlug": "gitlab",
+    "title": "GitLab 19.7 released",
+    "url": "https://docs.gitlab.com/releases/19/gitlab-19-7-released/",
+    "date": "2026-12-17",
+    "summary": ""
+  },
+  {
+    "company": "GitLab",
+    "companySlug": "gitlab",
     "title": "Who decides whether AI-generated code is safe to ship?",
     "url": "https://about.gitlab.com/blog/ai-generated-code-safe-to-ship/",
     "date": "2026-12-14",
@@ -101,7 +141,7 @@
     "title": "Turn Slack conversations into trusted software, faster",
     "url": "https://about.gitlab.com/blog/gitlab-slack-integration-for-software-factory/",
     "date": "2026-11-19",
-    "summary": "Most software starts as a conversation: a customer requests a new capability, a product manager weighs it against the roadmap, an engineer checks feasibility, and a security lead asks what it touches. Then someone has to…"
+    "summary": "Update: GitLab for Slack is now generally available on GitLab.com, GitLab Self-Managed, and GitLab Dedicated. Teams mention @GitLab in a channel or thread, and GitLab Duo turns Slack conversations into tracked work items…"
   },
   {
     "company": "GitLab",
@@ -358,45 +398,5 @@
     "url": "https://about.gitlab.com/blog/scaling-git-for-the-agentic-software-factory/",
     "date": "2026-10-13",
     "summary": "AI agents are fundamentally changing the economics of software development. As the cost of producing code falls, the volume of changes moving through the software factory is accelerating beyond what infrastructure design…"
-  },
-  {
-    "company": "GitLab",
-    "companySlug": "gitlab",
-    "title": "GitLab Critical Patch Release: 19.4.2, 19.3.4, 19.2.8",
-    "url": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-4-2-released/",
-    "date": "2026-10-12",
-    "summary": ""
-  },
-  {
-    "company": "GitLab",
-    "companySlug": "gitlab",
-    "title": "Track organization-wide security risk in one dashboard",
-    "url": "https://about.gitlab.com/blog/security-risk-in-one-dashboard/",
-    "date": "2026-10-08",
-    "summary": "If you run application security across more than one top-level group, getting a single organization-wide view of your risk has meant manually pulling together data. That is operational work rebuilt in spreadsheets and on…"
-  },
-  {
-    "company": "GitLab",
-    "companySlug": "gitlab",
-    "title": "Every artifact your teams ship, assembled right the first time",
-    "url": "https://about.gitlab.com/blog/transcend-artifact-central/",
-    "date": "2026-10-06",
-    "summary": "Every software build is assembled from open source packages, base images, and libraries, with your code on top. When one of those components is missing or has drifted, the build fails. At agent speed, those failures mult…"
-  },
-  {
-    "company": "GitLab",
-    "companySlug": "gitlab",
-    "title": "Dependency Firewall: Block risky packages before the build",
-    "url": "https://about.gitlab.com/blog/transcend-dependency-firewall/",
-    "date": "2026-10-06",
-    "summary": "Attackers disguise malicious packages as ones you trust. In June 2026, GitLab researchers found five malicious PyPI packages , four of them typosquats of Flask, Requests, and NumPy, that run at install time and steal CI/…"
-  },
-  {
-    "company": "GitLab",
-    "companySlug": "gitlab",
-    "title": "GitLab Transcend: Speed you can trust, all the way to production",
-    "url": "https://about.gitlab.com/blog/transcend-india-announcements/",
-    "date": "2026-10-06",
-    "summary": "At Transcend, we made over a dozen announcements across all four layers of our architecture for agentic software engineering: agent orchestration, data and context, DevOps workflows, and governance and security. Watch th…"
   }
 ]
