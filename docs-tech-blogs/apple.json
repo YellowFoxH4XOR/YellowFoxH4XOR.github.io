@@ -2,6 +2,14 @@
   {
     "company": "Apple",
     "companySlug": "apple",
+    "title": "Scaling Laws for Speech-Only Language Models",
+    "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+    "date": "2026-12-18",
+    "summary": "Recent unified speech tokenisers are designed to capture paralinguistic and acoustic cues alongside linguistic content, allowing speech-only language models (spoken LMs) to model not only what is said but also how it is…"
+  },
+  {
+    "company": "Apple",
+    "companySlug": "apple",
     "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
     "url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
     "date": "2026-12-17",
@@ -390,13 +398,5 @@
     "url": "https://machinelearning.apple.com/research/communication-bottleneck-serialization",
     "date": "2026-09-29",
     "summary": "When language models reason in chain-of-thought or exchange free-text intermediates, they serialize structured information into natural language. How much tree-structured compositional content survives this bottleneck? W…"
-  },
-  {
-    "company": "Apple",
-    "companySlug": "apple",
-    "title": "Faster Rates for Federated Variational Inequalities",
-    "url": "https://machinelearning.apple.com/research/federated-variational-inequalities",
-    "date": "2026-09-28",
-    "summary": "In this paper, we study federated optimization for solving stochastic variational inequalities (VIs), a problem that has attracted growing attention in recent years. Despite substantial progress, a significant gap remain…"
   }
 ]

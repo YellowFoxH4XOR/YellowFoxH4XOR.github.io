@@ -2,6 +2,14 @@
   {
     "company": "Cloudflare",
     "companySlug": "cloudflare",
+    "title": "Observing BGP during an RPKI outage",
+    "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+    "date": "2026-12-18",
+    "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the…"
+  },
+  {
+    "company": "Cloudflare",
+    "companySlug": "cloudflare",
     "title": "So much crawling goes to waste. We looked at how to make it smarter.",
     "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
     "date": "2026-12-16",
@@ -390,13 +398,5 @@
     "url": "https://blog.cloudflare.com/emudhra-certificate-compromise/",
     "date": "2026-10-20",
     "summary": "Following the discovery that eight eMudhra intermediate certificates use weak keys, Cloudflare is deploying mitigations and releasing client updates. We explain the impact, our response, and what customers and developers…"
-  },
-  {
-    "company": "Cloudflare",
-    "companySlug": "cloudflare",
-    "title": "Introducing tsrs: A port of TypeScript to Rust",
-    "url": "https://blog.cloudflare.com/typescript-rust-port/",
-    "date": "2026-10-20",
-    "summary": "Cloudflare is collaborating on tsrs, a Rust port of TypeScript that is up to 8x faster and uses 70% less memory."
   }
 ]
