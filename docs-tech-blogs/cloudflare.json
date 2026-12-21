@@ -2,6 +2,14 @@
   {
     "company": "Cloudflare",
     "companySlug": "cloudflare",
+    "title": "Introducing global rate limiting",
+    "url": "https://blog.cloudflare.com/global-rate-limiting/",
+    "date": "2026-12-21",
+    "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificin…"
+  },
+  {
+    "company": "Cloudflare",
+    "companySlug": "cloudflare",
     "title": "Observing BGP during an RPKI outage",
     "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
     "date": "2026-12-18",
@@ -390,13 +398,5 @@
     "url": "https://blog.cloudflare.com/webmcp-commerce/",
     "date": "2026-10-21",
     "summary": "Almost 100,000 Commerce.com domains now give AI agents real shopping tools through WebMCP on Cloudflare. Here's how we turned it on across every store at once, while keeping each merchant in control."
-  },
-  {
-    "company": "Cloudflare",
-    "companySlug": "cloudflare",
-    "title": "8 eMudhra certificates are compromised. Here's what you need to know",
-    "url": "https://blog.cloudflare.com/emudhra-certificate-compromise/",
-    "date": "2026-10-20",
-    "summary": "Following the discovery that eight eMudhra intermediate certificates use weak keys, Cloudflare is deploying mitigations and releasing client updates. We explain the impact, our response, and what customers and developers…"
   }
 ]
