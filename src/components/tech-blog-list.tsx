@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { Search, X } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { SparkIcon } from "@/components/icons";
 import { TechBlogCard } from "@/components/tech-blog-card";
 import { TechBlogPagination } from "@/components/tech-blog-pagination";
 import { TECH_BLOG_PAGE_SIZE, techBlogSearchPath } from "@/lib/tech-blog-pagination";
@@ -23,8 +22,8 @@ type Props = {
 export function TechBlogList({ entries, companies, totalEntries, totalResults, page, totalPages, query = "", source = "" }: Props) {
   const active = companies.find((company) => company.slug === source);
   const railItem = (selected: boolean) => cn(
-    "group flex min-h-9 w-full items-center gap-2 py-1 text-left font-mono text-meta transition-colors duration-200",
-    selected ? "text-brand" : "text-muted-foreground hover:text-foreground",
+    "group flex min-h-9 w-full items-center gap-2 rounded-md px-2.5 py-1 text-left text-meta transition-colors duration-200",
+    selected ? "bg-signal font-semibold text-signal-ink" : "text-muted-foreground hover:text-foreground",
   );
   const first = totalResults === 0 ? 0 : (page - 1) * TECH_BLOG_PAGE_SIZE + 1;
   const last = (page - 1) * TECH_BLOG_PAGE_SIZE + entries.length;
@@ -32,18 +31,14 @@ export function TechBlogList({ entries, companies, totalEntries, totalResults, p
   return (
     <div className="spread">
       <div className="spread-rail">
-        <div className="flex items-center gap-3">
-          <SparkIcon className="size-3 shrink-0 text-brand" />
-          <h2 className="eyebrow shrink-0">Sources</h2>
-          <span aria-hidden className="h-px flex-1 bg-hairline lg:hidden" />
-        </div>
+        <h2 className="text-lead font-semibold lg:px-2.5">Sources</h2>
         <nav aria-label="Engineering blog sources" className="mt-4 hidden max-h-[calc(100vh-13rem)] overflow-y-auto pr-2 lg:block">
           <Link href={techBlogSearchPath({ query })} prefetch={false} className={railItem(!source)} aria-current={!source ? "page" : undefined}>
-            <span className="min-w-0 flex-1">All sources</span><span className="text-subtle">{totalEntries}</span>
+            <span className="min-w-0 flex-1">All sources</span><span>{totalEntries}</span>
           </Link>
           {companies.map((company) => (
             <Link key={company.slug} href={techBlogSearchPath({ query, source: company.slug })} prefetch={false} className={railItem(source === company.slug)} aria-current={source === company.slug ? "page" : undefined}>
-              <span className="min-w-0 flex-1">{company.name}</span><span className="text-subtle">{company.count}</span>
+              <span className="min-w-0 flex-1">{company.name}</span><span>{company.count}</span>
             </Link>
           ))}
         </nav>
@@ -53,7 +48,7 @@ export function TechBlogList({ entries, companies, totalEntries, totalResults, p
         <form action="/tech-blogs/search" method="get" role="search" className="mb-5 flex flex-wrap items-center gap-3">
           <div className="w-full lg:hidden">
             <label htmlFor="feed-source" className="sr-only">Filter by source</label>
-            <select id="feed-source" name="source" defaultValue={source} className="min-h-11 w-full rounded-md border border-border bg-card px-3 py-2 font-mono text-meta text-foreground">
+            <select id="feed-source" name="source" defaultValue={source} className="min-h-11 w-full rounded-md border border-border bg-card px-3 py-2 text-base text-foreground">
               <option value="">All sources ({totalEntries})</option>
               {companies.map((company) => <option key={company.slug} value={company.slug}>{company.name} ({company.count})</option>)}
             </select>
@@ -70,7 +65,7 @@ export function TechBlogList({ entries, companies, totalEntries, totalResults, p
             </Link>
           )}
         </form>
-        <p role="status" className="mb-4 font-mono text-meta text-muted-foreground">
+        <p role="status" className="mb-4 text-meta text-muted-foreground">
           {totalResults > 0 ? `${first}–${last} of ${totalResults} articles` : "0 matching articles"}
           {active ? ` from ${active.name}` : ""}{query ? ` matching “${query}”` : ", newest first"}
         </p>

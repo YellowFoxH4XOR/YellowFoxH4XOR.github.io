@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Download } from "lucide-react";
 import {
   summary,
   experience,
@@ -17,7 +16,7 @@ import { Breadcrumbs } from "@/components/breadcrumbs";
 
 export const metadata: Metadata = pageMetadata(
   "Platform Engineer Resume & Experience",
-  "Senior platform engineer — 7+ years of Python/Go, developer infrastructure, AI tooling, and cloud automation. Experience, skills, open source, and education.",
+  "Backend and platform engineer with 7+ years in Python and Go: developer platforms, Kubernetes, observability, Temporal and LLM infrastructure. Experience, skills and education.",
   "/resume",
 );
 
@@ -34,12 +33,11 @@ export default function ResumePage() {
         <hr className="mb-8 mt-4" />
       </div>
       <PageHeader
-        eyebrow={site.jobTitle}
-        title="The work."
+        title="Resume"
         deck={<p>{summary}</p>}
         action={resumePdfUrl && (
           <a className="primary-link" href={resumePdfUrl} target="_blank" rel="noopener noreferrer" download>
-            <Download className="size-4" aria-hidden />Download PDF
+            Download PDF
           </a>
         )}
       />
@@ -53,9 +51,17 @@ export default function ResumePage() {
               <p className="company">{job.company}</p>
               <p className="job-meta">{job.period} · {job.location}</p>
               {job.team && <p className="job-meta">{job.team}</p>}
-              <ul>
-                {job.highlights.map((point) => <li key={point}>{point}</li>)}
-              </ul>
+              <p className="job-intro">{job.intro}</p>
+              {job.sections.map((section) => (
+                <div className="job-section" key={section.heading ?? job.company}>
+                  {section.heading && <h4>{section.heading}</h4>}
+                  {section.context && <p className="job-context">{section.context}</p>}
+                  <ul>
+                    {section.points.map((point) => <li key={point}>{point}</li>)}
+                  </ul>
+                  {section.stack && <p className="job-context">Built with {section.stack}.</p>}
+                </div>
+              ))}
             </article>
           ))}
         </div>
@@ -78,7 +84,7 @@ export default function ResumePage() {
             <article className="resume-job" key={project.name}>
               <h3>
                 {project.url ? (
-                  <a className="link-ember" href={project.url} target="_blank" rel="noopener noreferrer">
+                  <a className="link-sweep" href={project.url} target="_blank" rel="noopener noreferrer">
                     {project.name}
                   </a>
                 ) : project.name}

@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, Spline_Sans_Mono } from "next/font/google";
+import { Familjen_Grotesk, Spline_Sans_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Navbar } from "@/components/navbar";
@@ -8,13 +8,13 @@ import { ScrollToTop } from "@/components/scroll-to-top";
 import { site } from "@/lib/site";
 import { pageAlternates } from "@/lib/page-metadata";
 
-// Display + body voice: a crafted grotesque with real character.
-const bricolage = Bricolage_Grotesque({
+// Headings and body text.
+const familjen = Familjen_Grotesk({
   variable: "--font-sans",
   subsets: ["latin"],
 });
 
-// Data voice: a quiet mono for dates, measurements, and code.
+// Code only.
 const splineMono = Spline_Sans_Mono({
   variable: "--font-mono",
   subsets: ["latin"],
@@ -60,18 +60,17 @@ export const metadata: Metadata = {
   },
   icons: {
     // Explicit SVG preference plus Next's fingerprinted app/favicon.ico fallback.
-    // Version the replacement assets so cached purple icons are not reused.
-    icon: [{ url: "/icon.svg?v=ember-fox", type: "image/svg+xml", sizes: "any" }],
-    apple: "/favicon/apple-touch-icon.png?v=ember-fox",
+    // Version the replacement assets so cached older icons are not reused.
+    icon: [{ url: "/icon.svg?v=yellow-fox", type: "image/svg+xml", sizes: "any" }],
+    apple: "/favicon/apple-touch-icon.png?v=yellow-fox",
   },
   manifest: "/favicon/site.webmanifest",
 };
 
-// Tints mobile browser chrome (address bar) to the ember accent. Matches the
-// PWA manifest theme_color; a single accent works across light/dark since the
-// site follows the system theme.
+// Tints mobile browser chrome (address bar) to the signal yellow. Matches the
+// PWA manifest theme_color and the homepage opening in both themes.
 export const viewport: Viewport = {
-  themeColor: "#b85c26",
+  themeColor: "#f8c20d",
 };
 
 export default function RootLayout({
@@ -83,7 +82,7 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${bricolage.variable} ${splineMono.variable} h-full antialiased`}
+      className={`${familjen.variable} ${splineMono.variable} h-full antialiased`}
     >
       <body className="relative flex min-h-full flex-col bg-background text-foreground">
         {/* Keyboard skip link — hidden until focused. */}

@@ -127,12 +127,12 @@ export function resumeSchema() {
         recognizedBy: { "@type": "Organization", name: e.school },
       })),
       // Each past role as an Occupation. Title, employer, and period are folded
-      // into the name (Occupation has no employer field) with the highlights as
+      // into the name (Occupation has no employer field) with the points as
       // the description — enough for an engine to summarise the work history.
       hasOccupation: experience.map((job) => ({
         "@type": "Occupation",
         name: `${job.title} · ${job.company} (${job.period})`,
-        description: job.highlights.join(" "),
+        description: [job.intro, ...job.sections.flatMap((section) => section.points)].join(" "),
       })),
     },
   };

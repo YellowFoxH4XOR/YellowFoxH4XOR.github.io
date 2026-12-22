@@ -19,12 +19,11 @@ export default function BookshelfPage() {
       <JsonLd data={bookshelfSchema()} />
       <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Bookshelf", path: "/bookshelf" }]} />
       <PageHeader
-        eyebrow={`${books.length} books, beyond the screen.`}
-        title="Bookshelf."
+        title="Bookshelf"
         deck={
           <p>
-            From database internals to the role of chance. Books on engineering,
-            decisions, and the way we work.
+            {books.length} books on engineering, decisions and the way we work,
+            from database internals to the role of chance.
           </p>
         }
       />
@@ -38,7 +37,7 @@ export default function BookshelfPage() {
                 width={book.width}
                 height={book.height}
                 priority={index === 0}
-                sizes="(max-width: 640px) 115px, 225px"
+                sizes="(max-width: 760px) 112px, 180px"
               />
             </div>
             <h2>{book.title}</h2>

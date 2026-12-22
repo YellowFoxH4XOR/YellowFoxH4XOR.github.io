@@ -1,4 +1,7 @@
-# Ember & Ink
+# Ember & Ink (superseded)
+
+Replaced on 2026-12-22 by "Night yellow". See `src/app/design_spec.md`. The
+record below describes the previous identity.
 
 Recorded 2026-10-31 from this project's existing source, not from memory.
 

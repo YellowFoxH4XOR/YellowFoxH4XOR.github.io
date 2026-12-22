@@ -11,10 +11,9 @@ export default function OpengraphImage() {
   return new ImageResponse(
     (
       <OgCard
-        eyebrow={site.role}
-        title="I build the pipes AI products run on."
-        footerLeft={site.url.replace(/^https?:\/\//, "")}
-        footerRight={site.name}
+        title={site.headline.join(" ")}
+        titleSize={148}
+        footerLeft={`${site.name}, ${site.role.toLowerCase()}`}
       />
     ),
     { ...size, fonts: ogFonts() },

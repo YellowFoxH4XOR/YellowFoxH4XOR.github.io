@@ -73,10 +73,10 @@ export function TableOfContents({ items }: { items: TocItem[] }) {
                 href={`#${item.id}`}
                 aria-current={active ? "location" : undefined}
                 className={cn(
-                  "-ml-px block border-l py-1.5 pr-2 text-[0.8rem] leading-5 transition-colors duration-200",
+                  "-ml-px block border-l-2 py-1.5 pr-2 text-meta leading-5 transition-colors duration-200",
                   item.depth === 3 ? "pl-7" : "pl-4",
                   active
-                    ? "border-brand font-medium text-foreground"
+                    ? "border-signal font-medium text-foreground"
                     : "border-transparent text-subtle hover:border-border hover:text-foreground",
                 )}
               >

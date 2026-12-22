@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Interaction and discoverability checks for the Pi Designer integration.
+// Interaction and discoverability checks for the rendered site.
 // Uses the same optional PLAYWRIGHT_PATH setup as design-check.mjs.
 import assert from "node:assert/strict";
 import { mkdir } from "node:fs/promises";
@@ -40,27 +40,26 @@ try {
   const feature = page.locator(".writing-feature");
   const featuredHref = await feature.locator(".post-title-link").getAttribute("href");
   const featuredTitle = await feature.locator("h3").innerText();
-  const hasTrace = featuredHref === "/blog/how-dragonfly-outruns-redis";
-  const actionHref = await feature.locator(hasTrace ? ".command-trace" : ".text-link").getAttribute("href");
-  assert.equal(new URL(actionHref, base).pathname, featuredHref, "Featured action opens the advertised essay");
-  const portrait = page.locator(".portrait img");
-  const portraitBefore = await portrait.boundingBox();
-  await portrait.hover();
-  await page.waitForFunction(() => getComputedStyle(document.querySelector(".portrait img")).filter === "grayscale(0) brightness(1.1)");
-  assert.deepEqual(await portrait.boundingBox(), portraitBefore, "Portrait brightens without shifting layout");
-  await page.locator("h1").hover();
-  await page.waitForFunction(() => getComputedStyle(document.querySelector(".portrait img")).filter === "grayscale(0.85) brightness(1)");
-  await page.locator(".portrait figcaption a").focus();
-  await page.waitForFunction(() => getComputedStyle(document.querySelector(".portrait img")).filter === "grayscale(0) brightness(1.1)");
-  await page.locator(".portrait figcaption a").evaluate((element) => element.blur());
-  const product = page.locator("#deckle-image");
-  const frameBefore = await page.locator(".product-image-frame").boundingBox();
-  await page.getByRole("button", { name: "Your desk", exact: true }).click();
-  assert.equal(await page.getByRole("button", { name: "Your desk", exact: true }).getAttribute("aria-pressed"), "true");
-  assert.match(await product.getAttribute("alt"), /native desk/);
-  assert.equal((await page.locator(".product-image-frame").boundingBox()).height, frameBefore.height, "Gallery has no frame shift");
-  await page.getByRole("button", { name: "Paper library", exact: true }).click();
-  assert.match(await product.getAttribute("alt"), /paper library/);
+  assert.equal(await feature.locator(".primary-link").getAttribute("href"), featuredHref, "Featured action opens the advertised essay");
+  await page.getByRole("link", { name: "See my work", exact: true }).click();
+  await page.waitForFunction(() => Math.abs(document.querySelector("#work").getBoundingClientRect().top) < 120);
+  // The grain covers the whole Deckle section, so it must never block a click.
+  const slider = page.getByRole("slider", { name: /Paper intensity/ });
+  // Reduced motion gives every property a 0.01ms transition, so the rendered
+  // value lands one frame after the input event.
+  const grainReaches = (value) => page.waitForFunction((expected) => Number(getComputedStyle(document.querySelector(".paper-grain")).opacity) === expected, value);
+  await grainReaches(0.22);
+  await slider.focus();
+  await page.keyboard.press("End");
+  await grainReaches(1);
+  assert.equal(await page.locator(".grain-control output").innerText(), "100%");
+  assert.ok(await page.locator(".studio-note a").evaluate((link) => {
+    link.scrollIntoView({ block: "center" });
+    const box = link.getBoundingClientRect();
+    return link.contains(document.elementFromPoint(box.x + box.width / 2, box.y + box.height / 2));
+  }), "Links under the grain still receive clicks");
+  await page.keyboard.press("Home");
+  await grainReaches(0);
   await page.getByRole("button", { name: "Toggle theme" }).click();
   await page.waitForFunction(() => document.documentElement.classList.contains("dark"));
   await assertImages(page);
@@ -102,12 +101,8 @@ try {
     assert.equal(await page.locator("h1").count(), 1);
   }
   assert.equal(featuredHref, articleLinks[0], "The homepage features the newest essay in the archive");
-  await page.goto(new URL(actionHref, base).href, { waitUntil: "domcontentloaded" });
+  await page.goto(new URL(featuredHref, base).href, { waitUntil: "domcontentloaded" });
   assert.equal(await page.locator("h1").innerText(), featuredTitle);
-  if (hasTrace) {
-    const traceId = new URL(actionHref, base).hash.slice(1);
-    assert.ok(traceId && await page.evaluate((id) => !!document.getElementById(id), decodeURIComponent(traceId)), "Homepage command trace targets a real heading");
-  }
   await page.waitForLoadState("networkidle");
   await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
   await page.waitForFunction(() => document.querySelector('[role="progressbar"]').getAttribute("aria-valuenow") === "100");
@@ -121,7 +116,7 @@ try {
   await page.goto(base, { waitUntil: "networkidle" });
   await assertImages(page);
   await page.screenshot({ path: `${output}/pi-home-mobile.png`, fullPage: true });
-  const summary = page.locator('summary[aria-label="Navigation menu"]');
+  const summary = page.locator(".mobile-menu summary");
   const mobileNav = page.getByRole("navigation", { name: "Mobile navigation", exact: true });
   await summary.click();
   assert.ok(await mobileNav.isVisible());
@@ -199,7 +194,7 @@ try {
   assert.ok(await plain.locator("a.defer-offscreen").count() > 0, "Global source and keyword search works without JavaScript");
   await nojs.close();
   assert.deepEqual(errors, [], "No client-side exceptions");
-  console.log("PASS: server-rendered metadata/schema, all articles, gallery, theme, archive/search/URL history, mobile menu, feed search, no-JS content/navigation, feeds/PDF, and screenshots");
+  console.log("PASS: server-rendered metadata/schema, all articles, Deckle grain control, theme, archive/search/URL history, mobile menu, feed search, no-JS content/navigation, feeds/PDF, and screenshots");
 } finally {
   await browser.close();
 }

@@ -29,14 +29,11 @@ export function TechBlogArchive({ entries, companies, totalEntries, totalResults
       <JsonLd data={techBlogsCollectionSchema(entries, { path, total: totalResults, offset: (page - 1) * TECH_BLOG_PAGE_SIZE })} />
       <Breadcrumbs items={crumbs} />
       <PageHeader
-        eyebrow="Engineering blogs & AI research"
-        title="Reading room."
-        deck={<p>A reading room from engineering teams and AI labs: titles, short feed excerpts, and links to the originals. For my own essays, explore <Link href="/blog" className="text-brand link-ember">the writing archive</Link>.</p>}
-        meta={[`${totalEntries} articles tracked`, `${companies.length} sources`, "Refresh scheduled daily"]}
+        title="Reading room"
+        deck={<p>Articles from engineering teams and AI labs, with short excerpts and links to the originals. You can read my own essays under <Link href="/blog" className="text-brand link-sweep">Writing</Link>.</p>}
+        meta={[`${totalEntries.toLocaleString("en-US")} articles`, `${companies.length} sources`, "refresh scheduled daily"]}
       />
-      <div className="block-gap">
-        <TechBlogList entries={entries} companies={companies} totalEntries={totalEntries} totalResults={totalResults} page={page} totalPages={totalPages} query={query} source={source} />
-      </div>
+      <TechBlogList entries={entries} companies={companies} totalEntries={totalEntries} totalResults={totalResults} page={page} totalPages={totalPages} query={query} source={source} />
     </div>
   );
 }

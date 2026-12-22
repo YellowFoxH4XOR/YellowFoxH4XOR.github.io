@@ -20,13 +20,12 @@ export default function BlogIndexPage() {
       {posts.length > 0 && <JsonLd data={blogSchema(posts)} />}
       <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Writing", path: "/blog" }]} />
       <PageHeader
-        eyebrow="Field notes from building real systems."
-        title="Writing."
+        title="Writing"
         deck={
           <p>
             Python, Go, AI infrastructure, and distributed systems. What worked,
             what broke, and what I learned along the way. Also available via the{" "}
-            <a href="/feed.xml" className="text-brand link-ember">RSS feed</a>.
+            <a href="/feed.xml" className="text-brand link-sweep">RSS feed</a>.
           </p>
         }
       />

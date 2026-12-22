@@ -25,7 +25,7 @@ ${site.intro}
 - Links: ${site.sameAs.join(" | ")}
 
 ## Pages
-- [Home](${site.url}/): Intro and latest writing.
+- [Home](${site.url}/): AI developer platform work, open-source patches, Deckle, and latest writing.
 - [Blog](${site.url}/blog): Articles on engineering and systems.
 - [Tech Blogs](${site.url}/tech-blogs): Paginated reading room of external engineering posts and AI research, aggregated from feeds with short excerpts and links to the originals. Follow the page links to browse the archive.
 - [Reading room search](${site.url}/tech-blogs/search): GET search across the full archive using q (keyword) and source (source slug), with page for additional results.

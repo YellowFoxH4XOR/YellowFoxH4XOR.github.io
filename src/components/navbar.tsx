@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
-import { ArrowRight, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { navLinks, site } from "@/lib/site";
 import { ThemeToggle } from "@/components/theme-toggle";
 
@@ -20,7 +20,7 @@ export function Navbar() {
         menu.current?.querySelector("summary")?.focus();
       }
     };
-    const desktop = window.matchMedia("(min-width: 769px)");
+    const desktop = window.matchMedia("(min-width: 961px)");
     desktop.addEventListener("change", close);
     document.addEventListener("keydown", escape);
     return () => {
@@ -37,24 +37,20 @@ export function Navbar() {
       onClick={() => { if (menu.current) menu.current.open = false; }}
     >
       {link.label}
-      <ArrowRight className="mobile-nav-arrow" aria-hidden />
     </Link>
   ));
   return (
-    <header className="site-header site-wrap" id="top" data-print-hide>
-      <div className="header-inner">
-        <Link className="site-brand" href="/" aria-label={`${site.name}, home`}>
-          <span className="brand-monogram" aria-hidden>ak.</span>
-          <span className="brand-divider" aria-hidden>/</span>
-          <span className="brand-name">{site.name}</span>
-        </Link>
+    <header className="site-header" id="top" data-print-hide>
+      <div className="header-inner site-wrap">
+        <Link className="site-brand" href="/" rel="home">{site.name}</Link>
         <div className="nav-wrap">
           <nav className="desktop-nav" aria-label="Main navigation">
             {links}
           </nav>
           <ThemeToggle />
           <details className="mobile-menu" ref={menu}>
-            <summary aria-label="Navigation menu">
+            <summary>
+              Menu
               <Menu className="menu-open" aria-hidden />
               <X className="menu-close" aria-hidden />
             </summary>

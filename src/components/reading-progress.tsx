@@ -61,7 +61,7 @@ export function ReadingProgress() {
     >
       <div
         ref={fill}
-        className="h-full w-full origin-top bg-brand shadow-[0_0_8px_var(--color-brand)] transition-transform duration-150 ease-out"
+        className="h-full w-full origin-top bg-signal transition-transform duration-150 ease-out"
         style={{ transform: "scaleY(0)" }}
       />
     </div>,

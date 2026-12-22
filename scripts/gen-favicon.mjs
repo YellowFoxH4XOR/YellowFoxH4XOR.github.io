@@ -10,7 +10,7 @@ const png = (size, opaque = false) => {
   const image = sharp(SVG).resize(size, size);
   // Installed app icons should have an opaque background; the OS applies its
   // own corner mask. Browser favicons retain the rounded tile's transparency.
-  if (opaque) image.flatten({ background: "#261c15" });
+  if (opaque) image.flatten({ background: "#14172c" });
   return image.png({ compressionLevel: 9 }).toBuffer();
 };
 
@@ -65,4 +65,4 @@ await Promise.all([
   writeFile("public/favicon/android-chrome-512x512.png", p512),
 ]);
 
-console.log("Ember fox favicon generated: SVG, 16/32/48px ICO, Apple touch icon, and 192/512px app icons.");
+console.log("Yellow fox favicon generated: SVG, 16/32/48px ICO, Apple touch icon, and 192/512px app icons.");

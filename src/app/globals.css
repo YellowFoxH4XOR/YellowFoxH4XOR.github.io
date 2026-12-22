@@ -1,7 +1,3 @@
-/* Hallmark · shape: Split Studio · genre: editorial · theme: brand · redesign: full · draw: b8ded6
- * paper: oklch(0.968 0.009 85) · accent: oklch(0.55 0.17 46) · display: Bricolage Grotesque · body: Bricolage Grotesque · hero: Banner · nav: edge-aligned, kept · footer: statement, kept · signature: Dragonfly command trace
- * axes: light/grotesk-sans/warm · posture: restrained · job: hire · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: H, separated the introduction from engineering evidence and enlarged the essay hierarchy */
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "./tokens.css";
@@ -16,6 +12,8 @@
   --color-foreground: var(--foreground);
   --color-brand: var(--brand);
   --color-brand-foreground: var(--brand-foreground);
+  --color-signal: var(--signal);
+  --color-signal-ink: var(--signal-ink);
   --color-subtle: var(--subtle);
   --color-ink: var(--ink);
   --color-ink-foreground: var(--ink-foreground);
@@ -67,13 +65,13 @@
   /* every step is a visible jump. Nothing on the site sizes itself     */
   /* outside this scale.                                                */
   /* ---------------------------------------------------------------- */
-  --text-micro: clamp(0.66rem, 0.64rem + 0.08vw, 0.7rem);
-  --text-meta: clamp(0.75rem, 0.73rem + 0.1vw, 0.8rem);
-  --text-body: clamp(1rem, 0.97rem + 0.14vw, 1.075rem);
+  --text-micro: 0.875rem;
+  --text-meta: 1rem;
+  --text-body: clamp(1.0625rem, 1.03rem + 0.14vw, 1.125rem);
   --text-lead: clamp(1.15rem, 1.06rem + 0.42vw, 1.4rem);
   --text-title: clamp(1.4rem, 1.24rem + 0.72vw, 1.9rem);
   --text-headline: clamp(1.8rem, 1.5rem + 1.35vw, 2.6rem);
-  --text-display: clamp(2.3rem, 1.75rem + 2.3vw, 3.45rem);
+  --text-display: clamp(2.5rem, 1.7rem + 3.3vw, 4.25rem);
   --text-mega: clamp(3rem, 1.85rem + 5.4vw, 6.25rem);
 
   /* Deliberate spacing rhythm: unrelated sections breathe far apart,
@@ -161,7 +159,7 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground selection:bg-brand/25 selection:text-foreground;
+    @apply bg-background text-foreground selection:bg-signal selection:text-signal-ink;
     font-size: var(--text-body);
     /* Real kerning + contextual alternates: the difference between type
        that is merely rendered and type that is set. */
@@ -192,7 +190,7 @@
     text-wrap: pretty;
   }
 
-  /* Warm scrollbar */
+  /* Scrollbar */
   ::-webkit-scrollbar {
     width: 8px;
     height: 8px;
@@ -318,8 +316,7 @@
   background-image: radial-gradient(var(--color-border) 1px, transparent 1px);
 }
 
-/* Solid surface card: hairline border, warm shadow, ember hover edge.
-   No blur, no glass — surfaces are opaque and calm. */
+/* Solid surface card: hairline border and an accent edge on hover. */
 @utility panel {
   background-color: var(--color-card);
   border: 1px solid var(--color-border);
@@ -339,8 +336,7 @@
   }
 }
 
-/* The anchored dark plane. One per page, maximum: it is what the warm
-   paper pushes against, and it stops working the moment it repeats. */
+/* Night-blue surface. */
 @utility ink-panel {
   background-color: var(--color-ink);
   color: var(--color-ink-foreground);
@@ -358,9 +354,8 @@
   contain-intrinsic-size: auto 11.5rem;
 }
 
-/* Repeated index rows (posts, books, feed entries). The hover is a warm
-   wash that bleeds past the text column plus a rule that lights up, so the
-   whole row responds rather than just the title. */
+/* Repeated index rows (posts, feed entries). A yellow wash bleeds past the
+   text column on hover, so the whole row responds. */
 @utility index-row {
   position: relative;
   isolation: isolate;
@@ -374,7 +369,7 @@
     border-radius: var(--radius-md);
     background: linear-gradient(
       to right,
-      color-mix(in oklch, var(--color-brand) 9%, transparent),
+      color-mix(in oklch, var(--signal) 24%, transparent),
       transparent 72%
     );
     opacity: 0;
@@ -386,8 +381,8 @@
   }
 }
 
-/* Ember underline sweep for inline links. */
-@utility link-ember {
+/* Underline that draws in on hover, for inline links. */
+@utility link-sweep {
   background-image: linear-gradient(currentColor, currentColor);
   background-size: 0% 1px;
   background-position: 0 100%;
@@ -401,10 +396,10 @@
   }
 }
 
-/* Mono eyebrow label used above section content. */
+/* Small label above a list, such as the essay contents. */
 @utility eyebrow {
   font-family: var(--font-sans);
-  font-size: var(--text-micro);
+  font-size: var(--text-meta);
   font-weight: 500;
   letter-spacing: normal;
   text-transform: none;
@@ -412,7 +407,7 @@
   color: var(--color-muted-foreground);
 }
 
-/* Book covers lift off the shelf: slight perspective tilt + warm page shadow. */
+/* Book covers lift off the shelf: slight perspective tilt and shadow. */
 @utility book-3d {
   transition:
     transform 0.5s var(--ease-out-expo),
@@ -506,17 +501,18 @@
 .article h3 {
   @apply scroll-mt-24 font-semibold tracking-tight text-foreground;
 }
-.article h1 {
-  @apply mt-12 text-2xl font-bold border-b border-border pb-3;
-}
+.article h1,
 .article h2 {
-  @apply mt-12 text-xl font-bold;
+  @apply mt-14;
+  font-size: var(--text-headline);
+  line-height: 1.08;
 }
 .article h3 {
-  @apply mt-8 text-lg;
+  @apply mt-10;
+  font-size: 1.4rem;
 }
 .article a {
-  @apply font-medium text-brand link-ember;
+  @apply font-medium text-brand underline decoration-1 underline-offset-4 hover:decoration-2;
 }
 .article ul {
   @apply list-disc pl-6 marker:text-brand;
@@ -527,18 +523,13 @@
 .article li + li {
   @apply mt-2;
 }
-/* Pull-quote voice: oversized ember quote mark instead of a side stripe. */
 .article blockquote {
-  @apply relative rounded-md bg-muted/60 px-5 py-4 pr-6 italic text-muted-foreground;
-}
-.article blockquote::before {
-  content: "\201C";
-  @apply absolute -top-3 left-2 font-sans text-4xl font-bold not-italic text-brand;
+  @apply rounded-md bg-muted px-6 py-5 text-foreground;
 }
 .article :not(pre) > code {
   @apply rounded border border-border bg-muted px-1.5 py-0.5 font-mono text-[0.85em] text-foreground;
 }
-/* Code panels are warm ink in both themes — a lit terminal on the page. */
+/* Code panels are dark in both themes. */
 .article pre {
   @apply overflow-x-auto rounded-lg border border-border/70 p-4 text-sm;
   background-color: var(--code-bg);
@@ -606,8 +597,7 @@
 /* ---------------------------------- */
 
 /* People print the resume and the occasional long post. Without this they get
-   the ambient glow layers, a sticky header stamped across the first page, and
-   ember text rendered as mud on a mono printer. */
+   the header stamped across the first page and yellow fills on a mono printer. */
 @media print {
   @page {
     margin: 16mm 14mm;
@@ -631,7 +621,7 @@
     text-shadow: none !important;
   }
 
-  /* Code panels are warm ink on screen; on paper that is a toner sink. */
+  /* Code panels are dark on screen; on paper that wastes toner. */
   .article pre {
     background: var(--code-bg) !important;
     color: var(--foreground) !important;

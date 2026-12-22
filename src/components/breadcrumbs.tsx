@@ -8,7 +8,7 @@ export function Breadcrumbs({ items }: { items: { name: string; path: string }[]
   return (
     <>
       <JsonLd data={breadcrumbSchema(items.map((item) => ({ name: item.name, url: `${site.url}${item.path}` })))} />
-      <nav aria-label="Breadcrumb" className="mb-5 font-mono text-meta text-muted-foreground">
+      <nav aria-label="Breadcrumb" className="text-meta text-muted-foreground">
         <ol className="flex flex-wrap items-center gap-x-2 gap-y-1">
           {items.map((item, index) => (
             <li key={item.path} className="inline-flex min-h-8 items-center gap-2">

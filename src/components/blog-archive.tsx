@@ -84,17 +84,15 @@ export function BlogArchive({ posts }: { posts: PostMeta[] }) {
       <div id="post-list">
         {filtered.map((post) => (
           <article className="archive-row" key={post.slug}>
-            <time className="archive-date" dateTime={post.date}>
-              {formatDate(post.date)}
-            </time>
             <div>
               <h2><Link href={`/blog/${post.slug}`}>{post.title}</Link></h2>
               <p>{post.excerpt}</p>
             </div>
-            <p className="archive-category">
-              {postCategory(post.tags)}<br />
-              <span className="text-muted-foreground">{post.readingTime}</span>
-            </p>
+            <div className="archive-facts">
+              <span>{postCategory(post.tags)}</span>
+              <time dateTime={post.date}>{formatDate(post.date)}</time>
+              <span>{post.readingTime}</span>
+            </div>
           </article>
         ))}
       </div>

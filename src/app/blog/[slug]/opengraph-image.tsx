@@ -23,18 +23,14 @@ export default async function PostOgImage({
 
   // Step the display size down as titles get longer, so a long headline still
   // lands inside three lines instead of overflowing the card.
-  const titleSize = title.length > 68 ? 56 : title.length > 44 ? 66 : 78;
+  const titleSize = title.length > 60 ? 84 : title.length > 40 ? 100 : 116;
 
   return new ImageResponse(
     (
       <OgCard
-        eyebrow="Writing"
         title={title}
         titleSize={titleSize}
-        footerLeft={
-          post ? `${formatDate(post.date)} · ${post.readingTime}` : undefined
-        }
-        footerRight={site.name}
+        footerLeft={post ? `${site.name}, ${formatDate(post.date)}` : site.name}
       />
     ),
     { ...size, fonts: ogFonts() },

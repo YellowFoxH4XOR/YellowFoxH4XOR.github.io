@@ -9,13 +9,11 @@ export const site = {
   // This must match the host the site is actually served on (canonical domain).
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://akshatkatiyar.com").replace(/\/+$/, ""),
   description:
-    "Senior platform engineer with 7+ years building developer infrastructure, automation, and distributed backend systems in Python and Go. Writing about engineering, systems, and the books I read.",
+    "Senior platform engineer with 7+ years building developer platforms, observability and backend systems in Python, Go and Rust. Writing about engineering, systems, and the books I read.",
   intro:
-    "I'm a senior platform engineer with 7+ years building developer infrastructure, automation, and distributed backend systems in Python and Go. At Commonwealth Bank I built the internal AI developer platform — coding-agent workspaces, MCP integrations, an LLM compatibility gateway, and evaluation telemetry — now used by 200+ engineers.",
-  shortIntro:
-    "I’m a senior platform engineer with 7+ years building developer infrastructure, automation, and distributed backend systems in Python and Go.",
-  currentWork:
-    "I built the internal AI developer platform now used by 200+ engineers: coding-agent workspaces, MCP integrations, an LLM gateway, and evaluation telemetry.",
+    "I'm a senior platform engineer with 7+ years of backend and platform work, mostly in Python and Go. At Commonwealth Bank I own the internal developer platform that 200+ engineers use, and the telemetry behind it. I also rewrote its network telemetry pipeline in Rust, built payload encryption for Temporal, and co-developed an on-premise LLM inference platform.",
+  // Homepage heading, one entry per line. Joined for the social card.
+  headline: ["I build AI tools", "for engineers"],
   greeting: "Hey, I'm Akshat",
 
   // SEO / structured-data fields.
@@ -45,6 +43,10 @@ export const site = {
     "backend engineer",
     "Python",
     "Go",
+    "Rust",
+    "Kubernetes",
+    "observability",
+    "Temporal",
     "FastAPI",
     "MCP",
     "LLM gateway",
@@ -55,11 +57,12 @@ export const site = {
 } as const;
 
 export const navLinks = [
+  { href: "/#work", label: "Work" },
   { href: "/blog", label: "Writing" },
-  { href: "/#studio", label: "Studio" },
+  { href: "/#studio", label: "Deckle" },
   { href: "/bookshelf", label: "Bookshelf" },
+  { href: "/tech-blogs", label: "Reading room" },
   { href: "/resume", label: "Resume" },
-  { href: "/tech-blogs", label: "Tech Blogs" },
 ] as const;
 
 export const socialLinks = [

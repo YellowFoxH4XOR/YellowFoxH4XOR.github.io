@@ -1,4 +1,3 @@
-import { ArrowUpRight } from "lucide-react";
 import { formatDate } from "@/lib/utils";
 import type { TechBlogEntry } from "@/lib/tech-blogs";
 
@@ -19,22 +18,11 @@ export function TechBlogCard({ entry }: { entry: TechBlogEntry }) {
       rel="noopener noreferrer"
       className="feed-card index-row defer-offscreen"
     >
-      <div className="feed-card-main">
-        <div className="feed-card-meta">
-          {/* Neutral pill, not an ember one. With 1200+ rows an accent-filled
-             chip on every line turns the accent into wallpaper, and brand
-             text on a brand tint only reaches 4.1:1 in the light theme. */}
-          <span className="feed-card-source">
-            {entry.company}
-          </span>
-          <time
-            dateTime={entry.date}
-            className="feed-card-date"
-          >
-            {formatDate(entry.date)}
-          </time>
-        </div>
-
+      <div className="feed-card-meta">
+        <span className="feed-card-source">{entry.company}</span>
+        <time dateTime={entry.date} className="feed-card-date">{formatDate(entry.date)}</time>
+      </div>
+      <div className="min-w-0">
         <h2 className="feed-card-title">
           {entry.title}
         </h2>
@@ -45,8 +33,6 @@ export function TechBlogCard({ entry }: { entry: TechBlogEntry }) {
           </p>
         )}
       </div>
-
-      <ArrowUpRight className="feed-card-arrow" aria-hidden />
     </a>
   );
 }

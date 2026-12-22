@@ -30,22 +30,25 @@ Coolify rebuild. There is **one source of truth for identity/metadata**:
 
 ## The design system — what lives where
 
-"Ember & Ink": warm drafting paper, an ember accent, and one anchored dark
-plane per page. The register is **brand** (this site's design is the product),
-so layouts are editorial rather than a centred stack.
+"Night yellow": sodium yellow, ink and night blue, all taken from the light in
+the site portrait. The homepage opens on yellow and every page closes on it;
+inner pages are white (night blue in the dark theme) with yellow kept for
+buttons, the current page and selected filters.
 
 | Concern | File | Notes |
 |---|---|---|
 | Semantic palette, shared spacing, homepage scale | `src/app/tokens.css` | Light, dark and print token sets |
 | Utilities, article + print CSS | `src/app/globals.css` | Tailwind theme aliases and utilities |
-| Homepage composition | `src/app/homepage.css` | Scoped editorial rules; shared chrome stays in `portfolio.css` |
-| Editorial two-track section | `src/components/section-rail.tsx` | Sticky label rail + content track |
-| Inner-page masthead | `src/components/page-header.tsx` | Headline left, deck right |
+| Homepage composition | `src/app/homepage.css` | One full-width `.band` per section; shared chrome stays in `portfolio.css` |
+| Platform diagram | `src/components/platform-map.tsx` | Resume facts only; keep in step with `src/lib/content.ts` |
+| Deckle grain control | `src/components/deckle-grain.tsx` | Slider changes overlay opacity; the overlay never takes clicks |
+| Inner-page masthead | `src/components/page-header.tsx` | Large title, then deck with an optional action |
 | Post contents rail | `src/components/table-of-contents.tsx` + `src/lib/toc.ts` | Scroll spy; ids match rehype-slug |
 | Regression suite | `scripts/design-check.mjs` | `npm run design-check` |
 
-**Type scale.** Fluid `clamp()` steps, `--text-micro` through `--text-mega`,
-each a visible jump (~1.3 ratio). Use the utilities (`text-mega`,
+**Type scale.** Familjen Grotesk throughout; Spline Sans Mono for code only.
+Labels are sentence case, never uppercase mono. Fluid `clamp()` steps,
+`--text-micro` through `--text-mega`. Use the utilities (`text-mega`,
 `text-display`, `text-headline`, `text-title`, `text-lead`, `text-meta`,
 `text-micro`). Do not invent one-off `text-[1.37rem]` sizes.
 
@@ -59,10 +62,13 @@ text must be `minmax(0, 1fr)`, never a bare `1fr` — `1fr` carries an implicit
 `min-width: auto`, so it refuses to shrink and clips content on phones.
 
 **Colour.** Three text tiers, all clearing WCAG AA: `foreground`,
-`muted-foreground` (~6.2:1), `subtle` (~4.6:1). **Never fade text with an
-opacity modifier** — `text-muted-foreground/70` and friends measure 2.6–3.9:1.
-Hierarchy comes from size, weight, and family. `ink` / `ink-foreground` /
-`ink-muted` / `ink-border` are the dark plane; at most one per page.
+`muted-foreground`, `subtle`. **Never fade text with an opacity modifier.**
+Hierarchy comes from size and weight. `--signal` is a fill for `--signal-ink`
+text: yellow text on white is unreadable, so links use `--brand` (blue in
+light, yellow in dark). `.on-signal` and `.on-night` re-point the semantic
+tokens for everything inside them; use them instead of one-off color rules.
+Social cards, the favicon and `themeColor` repeat the yellow as `#f8c20d`
+because they can't read CSS variables; change them together.
 
 **Motion.** Hovers 180ms on `--ease-out-quart`; entrances slower, on
 `--ease-out-expo`. No bounce, no elastic. Never animate layout properties.

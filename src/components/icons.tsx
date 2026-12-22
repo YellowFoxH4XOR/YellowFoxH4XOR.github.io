@@ -41,7 +41,7 @@ export function XIcon(props: IconProps) {
   );
 }
 
-// The ember spark: the site's signature mark (logo, eyebrows, separators).
+// Four-point spark used by the section rail and marquee.
 export function SparkIcon(props: IconProps) {
   return (
     <svg
