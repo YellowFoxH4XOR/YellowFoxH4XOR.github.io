@@ -41,6 +41,27 @@ try {
   const featuredHref = await feature.locator(".post-title-link").getAttribute("href");
   const featuredTitle = await feature.locator("h3").innerText();
   assert.equal(await feature.locator(".primary-link").getAttribute("href"), featuredHref, "Featured action opens the advertised essay");
+  // Reduced motion never starts the scene; the still image stands in for it.
+  assert.equal(await page.locator(".scene[data-live]").count(), 0, "Reduced motion keeps the still machine");
+  assert.ok(await page.locator(".scene img").isVisible(), "The still machine is visible under reduced motion");
+  const motion = await browser.newContext({ viewport: { width: 1440, height: 900 }, reducedMotion: "no-preference" });
+  const moving = await motion.newPage();
+  moving.on("pageerror", (error) => errors.push(error.message));
+  await moving.goto(base, { waitUntil: "networkidle" });
+  await moving.locator(".scene[data-live]").waitFor();
+  const frame = () => moving.locator(".scene canvas").screenshot();
+  const first = await frame();
+  await moving.waitForTimeout(400);
+  assert.ok(!first.equals(await frame()), "The gateway machine moves");
+  await moving.getByRole("button", { name: "Pause animation" }).press("Enter");
+  await moving.waitForTimeout(100);
+  const held = await frame();
+  await moving.waitForTimeout(400);
+  assert.ok(held.equals(await frame()), "The gateway machine can be paused from the keyboard");
+  await moving.getByRole("button", { name: "Play animation" }).press("Enter");
+  await moving.waitForTimeout(400);
+  assert.ok(!held.equals(await frame()), "The gateway machine resumes");
+  await motion.close();
   await page.getByRole("link", { name: "See my work", exact: true }).click();
   await page.waitForFunction(() => Math.abs(document.querySelector("#work").getBoundingClientRect().top) < 120);
   // The grain covers the whole Deckle section, so it must never block a click.

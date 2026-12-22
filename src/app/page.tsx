@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/lib/site";
@@ -59,7 +60,7 @@ export default function HomePage() {
         <div className="site-wrap">
           <h2 id="rewrite-heading">I replaced 45 pods with one Rust service</h2>
           <div className="rewrite-figure" role="img" aria-label="45 collector pods became one service">
-            <div className="rewrite-pods">{Array.from({ length: 45 }, (_, index) => <span key={index} />)}</div>
+            <div className="rewrite-pods">{Array.from({ length: 45 }, (_, index) => <span key={index} style={{ "--i": index } as CSSProperties} />)}</div>
             <div className="rewrite-service" />
           </div>
           <p className="lead">
@@ -117,17 +118,16 @@ export default function HomePage() {
               <code>_, h, w = image.shape</code>
             </div>
             <div className="patch-after">
-              <Image
-                src="/images/profile-portrait.jpg"
-                width={1120}
-                height={1493}
-                alt="A photo at its correct size, 640 by 480 pixels"
-                sizes="(max-width: 760px) 70vw, 540px"
-              />
+              <svg className="patch-picture" viewBox="0 0 640 480" role="img" aria-label="A picture at its correct size, 640 by 480 pixels">
+                <rect width="640" height="480" fill="var(--ink)" />
+                <circle cx="446" cy="168" r="84" fill="var(--signal)" />
+                <path d="M0 366 176 176l138 150 92-88 234 206v36H0Z" fill="oklch(0.62 0.11 262)" />
+                <path d="M0 430 210 322l164 84 122-54 144 62v66H0Z" fill="oklch(0.42 0.1 266)" />
+              </svg>
               <p className="patch-size">After: <span>640 × 480</span></p>
               <code>h, w = image.shape[0], image.shape[1]</code>
             </div>
-            <figcaption>The same image before and after the fix, drawn to scale. My photo is the example.</figcaption>
+            <figcaption>The same image before and after the fix, drawn to scale.</figcaption>
           </figure>
           <div className="patch-more">
             <p>I also have three merged changes in {omnigent.name}.</p>

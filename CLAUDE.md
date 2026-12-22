@@ -30,8 +30,8 @@ Coolify rebuild. There is **one source of truth for identity/metadata**:
 
 ## The design system — what lives where
 
-"Night yellow": sodium yellow, ink and night blue, all taken from the light in
-the site portrait. The homepage opens on yellow and every page closes on it;
+"Night yellow": sodium yellow, ink and night blue. The site does not show the
+owner's photo. The homepage opens on yellow and every page closes on it;
 inner pages are white (night blue in the dark theme) with yellow kept for
 buttons, the current page and selected filters.
 
@@ -40,6 +40,7 @@ buttons, the current page and selected filters.
 | Semantic palette, shared spacing, homepage scale | `src/app/tokens.css` | Light, dark and print token sets |
 | Utilities, article + print CSS | `src/app/globals.css` | Tailwind theme aliases and utilities |
 | Homepage composition | `src/app/homepage.css` | One full-width `.band` per section; shared chrome stays in `portfolio.css` |
+| Opening animation | `src/components/gateway-scene.tsx`, `src/lib/gateway-machine.ts` | three.js, loaded when idle over a still image. After changing the machine run `npm run generate:gateway-still` |
 | Platform diagram | `src/components/platform-map.tsx` | Resume facts only; keep in step with `src/lib/content.ts` |
 | Deckle grain control | `src/components/deckle-grain.tsx` | Slider changes overlay opacity; the overlay never takes clicks |
 | Inner-page masthead | `src/components/page-header.tsx` | Large title, then deck with an optional action |

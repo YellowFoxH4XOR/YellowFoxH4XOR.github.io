@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { getAllPosts, getPostBySlug, formatDate } from "@/lib/blog";
@@ -91,14 +90,11 @@ export default async function PostPage({ params }: Params) {
           <header className="mt-6 border-b border-hairline pb-9">
             <h1 className="text-display font-semibold">{post.title}</h1>
             <p className="mt-6 text-lead text-muted-foreground">{post.excerpt}</p>
-            <div className="mt-7 flex items-center gap-4">
-              <Image src="/images/profile-portrait.jpg" width={56} height={56} alt="" className="size-14 rounded-full object-cover object-[50%_60%]" />
-              <div className="text-meta">
-                <Link href="/resume" className="link-sweep inline-flex min-h-6 items-center font-semibold">{site.name}</Link>
-                <p className="text-muted-foreground">
-                  <time dateTime={post.date}>{formatDate(post.date)}</time>, {post.readingTime}
-                </p>
-              </div>
+            <div className="mt-7 text-meta">
+              <Link href="/resume" className="link-sweep inline-flex min-h-6 items-center font-semibold">{site.name}</Link>
+              <p className="text-muted-foreground">
+                <time dateTime={post.date}>{formatDate(post.date)}</time>, {post.readingTime}
+              </p>
             </div>
           </header>
         </div>

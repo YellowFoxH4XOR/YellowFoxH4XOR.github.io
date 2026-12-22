@@ -4,14 +4,28 @@
 .portfolio-home .lead { max-width: 52ch; font-size: var(--text-home-lead); line-height: 1.5; }
 
 /* Opening */
-.opening-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 36.4%); grid-template-rows: 1fr auto; column-gap: clamp(28px, 3.9vw, 56px); min-height: clamp(560px, calc(100svh - 84px), 860px); }
+.opening { position: relative; overflow: clip; }
+.opening-grid { display: grid; grid-template-rows: 1fr auto; min-height: clamp(560px, calc(100svh - 84px), 860px); }
 .opening h1 { align-self: end; max-width: none; padding-top: var(--space-xl); font-size: var(--text-home-title); line-height: .9; letter-spacing: -.045em; text-wrap: initial; }
-.opening h1 span { display: block; white-space: nowrap; }
+.opening h1 span { display: block; width: fit-content; white-space: nowrap; }
+.opening h1, .opening-next { position: relative; z-index: 1; pointer-events: none; }
+.opening-next > * { pointer-events: auto; }
 .opening-next { display: flex; align-items: center; gap: var(--space-action); padding-block: var(--space-action) var(--space-14); }
 .opening-next .primary-link { order: -1; }
 .opening-next p { max-width: 38ch; font-size: var(--text-home-lead); line-height: 1.4; }
-.portrait { grid-column: 2; grid-row: 1 / 3; position: relative; margin: 0; }
-.portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+
+/* Gateway machine. It stands straight on the section's yellow and runs off the
+   right edge. The still image and the canvas share one box and one framing. */
+.scene { position: absolute; inset: 0 0 0 auto; width: 59.7%; margin: 0; container-type: size; overflow: clip; }
+.scene canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+/* 94.88cqw = 100cqw / FULL_ASPECT in lib/gateway-machine.ts */
+.scene img { position: absolute; top: 50%; left: 50%; width: auto; height: min(100cqh, 94.88cqw); max-width: none; translate: -50% -50%; }
+.scene canvas { visibility: hidden; }
+.scene[data-live] canvas { visibility: visible; }
+.scene[data-live] img { visibility: hidden; }
+.scene-pause { position: absolute; right: var(--site-gutter); bottom: var(--space-lg); z-index: 2; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--signal-ink); color: oklch(1 0 0); cursor: pointer; }
+.scene-pause:hover { background: var(--button-hover); }
+.scene-pause svg { width: 20px; height: 20px; fill: currentColor; }
 
 /* Platform: how the parts connect */
 .platform .lead { margin-top: var(--space-lg); }
@@ -61,7 +75,7 @@
 .patch-figure { --px: clamp(.44px, .058vw, .84px); grid-row: 1 / 3; display: grid; grid-template-columns: 210px calc(640 * var(--px)); align-items: end; margin: 0; }
 .patch-before, .patch-after { display: grid; gap: var(--space-md); align-content: end; }
 .patch-sliver { width: calc(3 * var(--px)); height: calc(640 * var(--px)); background: var(--foreground); }
-.patch-after img { width: calc(640 * var(--px)); height: calc(480 * var(--px)); max-width: none; object-fit: cover; object-position: 50% 36%; }
+.patch-picture { width: calc(640 * var(--px)); height: calc(480 * var(--px)); }
 .patch-size { font-size: var(--text-home-item); font-weight: 600; line-height: 1.15; letter-spacing: -.02em; }
 .patch-figure code { display: block; font-size: .9375rem; line-height: 1.5; overflow-wrap: anywhere; color: var(--muted-foreground); }
 .patch-figure figcaption { grid-column: 1 / -1; margin-top: var(--space-lg); font-size: 1rem; color: var(--muted-foreground); }
@@ -131,7 +145,9 @@
   .opening h1 { padding-top: var(--space-lg); font-size: 15.6vw; }
   .opening-next { flex-direction: column; align-items: flex-start; gap: var(--space-5); padding-block: var(--space-lg) var(--space-action); }
   .opening-next .primary-link { order: 0; }
-  .portrait { height: min(108vw, 720px); margin-right: calc(var(--site-gutter) * -1); }
+  .opening { display: flex; flex-direction: column; }
+  .scene { position: relative; inset: auto; order: 1; width: 100%; height: min(94vw, 640px); margin-top: calc(var(--space-lg) * -1); }
+  .scene-pause { right: auto; left: var(--site-gutter); }
 }
 @media (max-width: 760px) {
   .platform-map { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: 0; margin-top: var(--space-xl); }
@@ -158,7 +174,21 @@
   .reading-list a { grid-template-columns: minmax(0, 1fr); }
   .reading-title { font-size: 1.25rem; }
 }
+/* Scroll-driven figures. Without support, or with reduced motion, the finished
+   state below is simply what the page shows. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .patch-picture { animation: patch-open linear both; animation-timeline: view(); animation-range: entry 55% cover 48%; }
+    .rewrite-figure { view-timeline: --rewrite; }
+    .rewrite-pods span { animation: pod-retire linear both; animation-timeline: --rewrite; animation-range: cover calc(22% + var(--i) * .5%) cover calc(27% + var(--i) * .5%); }
+    .rewrite-service { animation: service-arrive linear both; animation-timeline: --rewrite; animation-range: cover 40% cover 50%; }
+  }
+}
+@keyframes patch-open { from { clip-path: inset(0 99.53% 0 0); } to { clip-path: inset(0); } }
+@keyframes pod-retire { from { background: var(--signal); } }
+@keyframes service-arrive { from { transform: scale(.2); } }
 @media print {
+  .scene { display: none; }
   .portfolio-home .band { padding-block: 8mm; }
   .opening-grid { min-height: 0; }
   .paper-grain, .grain-control { display: none; }

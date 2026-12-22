@@ -2,20 +2,23 @@
 
 ## Direction
 
-The palette comes from the site portrait: sodium yellow from the lit tower, ink
-and night blue from the sky. The homepage opens on yellow with one large
-statement about the platform work and the portrait in full color. Every page
+The palette is sodium yellow, ink and night blue. The homepage opens on yellow
+with one large statement and a 3D machine that stands for the gateway: a shape
+sorter takes three request shapes and sends out identical blocks. It stands on
+the page's own yellow. The owner's photo is not used anywhere. Every page
 closes on the same yellow. Inner pages are white, or night blue in the dark
 theme, and use yellow only for buttons, the current page and selected filters.
 
 Familjen Grotesk sets headings and body text. Spline Sans Mono is for code.
-There are no uppercase labels, decorative marks or entrance animations.
+There are no uppercase labels, decorative marks or text entrance animations.
+Motion explains the work: the gateway scene, the 45 pods retiring and the
+corrected picture opening. The last two follow the scroll position.
 
 ## Homepage sections
 
 | Section | Question it answers | Source |
 |---|---|---|
-| Opening | Who is this and what does he build? | `components/home-hero.tsx`, `site.headline` |
+| Opening | Who is this and what does he build? | `components/home-hero.tsx`, `components/gateway-scene.tsx`, `site.headline` |
 | Platform | How do the parts fit together? | `components/platform-map.tsx` |
 | Telemetry rewrite | What else does he run there? | `page.tsx`, from `experience` in `lib/content.ts` |
 | Work history | Where else, and with what result? | `experience[].result` in `lib/content.ts` |
@@ -57,16 +60,18 @@ Rules for the evidence:
   focus to it.
 - `.on-signal` and `.on-night` re-point the semantic tokens, so text, links,
   borders and focus rings keep their contrast on colored surfaces in both themes.
-- Main controls are at least 44px tall. Reduced motion removes transitions.
+- Main controls are at least 44px tall. The gateway machine can be paused and
+  stops while off screen. Reduced motion, no JavaScript and no WebGL show its
+  still image and never load three.js; the scroll figures show their end state.
 - Archive search and topic filters restore from the URL. The reading room is
   server-rendered, 50 entries per page, with search through a GET form.
 - Print uses its own token set and hides navigation, footer, buttons and grain.
 
 ## Assets
 
-`profile-portrait.jpg` is a crop of the owner's photograph. The Deckle images
-are native view renders of the app. `paper-grain.png` is a generated seamless
-tile. Familjen Grotesk is under the SIL Open Font License
+The Deckle images are native view renders of the app. `paper-grain.png` is a
+generated seamless tile. `gateway-*.webp` are frames of our own 3D scene, drawn
+with three.js (MIT). Familjen Grotesk is under the SIL Open Font License
 (`_og-fonts/FamiljenGrotesk-OFL.txt`).
 
 ## Verification
