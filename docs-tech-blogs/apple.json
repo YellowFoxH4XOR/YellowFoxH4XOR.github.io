@@ -2,6 +2,14 @@
   {
     "company": "Apple",
     "companySlug": "apple",
+    "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+    "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+    "date": "2026-12-22",
+    "summary": "Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream ranking and auction. Recent work increasingly leverages LLMs to improve retrieval…"
+  },
+  {
+    "company": "Apple",
+    "companySlug": "apple",
     "title": "Scaling Laws for Speech-Only Language Models",
     "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
     "date": "2026-12-18",
@@ -390,13 +398,5 @@
     "url": "https://machinelearning.apple.com/research/sclate-agent-training-evaluation",
     "date": "2026-09-30",
     "summary": "Continual-learning agents are systems of models, harnesses, and memory operating over long multi-session horizons. Evaluating and training them requires interleaving tasks with agent-side events such as session stop and…"
-  },
-  {
-    "company": "Apple",
-    "companySlug": "apple",
-    "title": "The Communication Bottleneck: A Round-Trip Study of Tree-Structured Expression Serialization in Language Models",
-    "url": "https://machinelearning.apple.com/research/communication-bottleneck-serialization",
-    "date": "2026-09-29",
-    "summary": "When language models reason in chain-of-thought or exchange free-text intermediates, they serialize structured information into natural language. How much tree-structured compositional content survives this bottleneck? W…"
   }
 ]

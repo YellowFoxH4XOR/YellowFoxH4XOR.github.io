@@ -2,401 +2,401 @@
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Self-Fulfilling Views: Robot Policies Act Where They Look, Not on What They See",
-    "url": "https://arxiv.org/abs/2612.35085v1",
-    "date": "2026-12-21",
-    "summary": "A robot that chooses where to look can mistake its own prediction for visual evidence. Because the expert's next action guides the training view, a policy can learn to act where it looks. At deployment, the policy can ta…"
+    "title": "Mode-Avoiding Unlearning via Negative-Order Rényi Divergence",
+    "url": "https://arxiv.org/abs/2612.37178v1",
+    "date": "2026-12-22",
+    "summary": "Recent work on continual learning in Large Language Models (LLMs) shows that on-policy finetuning is implicitly biased toward the solution of minimal KL divergence from the base model, allowing reverse-KL-driven objectiv…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Nonparametric faithfulness violations due to cancellations of directed paths",
-    "url": "https://arxiv.org/abs/2612.35099v1",
-    "date": "2026-12-21",
-    "summary": "Faithfulness is a common assumption in causal discovery and is violated when there are conditional independences not implied by the graph. We study when a cancellation of a directed path from a source variable to a targe…"
+    "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
+    "url": "https://arxiv.org/abs/2612.37194v1",
+    "date": "2026-12-22",
+    "summary": "On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to smaller models. On-policy…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Robust Cross Subject EEG Decoding via Distributional Variance Modeling",
-    "url": "https://arxiv.org/abs/2612.35103v1",
-    "date": "2026-12-21",
-    "summary": "Latest progresses in brain computer interfaces (BCI) highlights the potential of deep learning for accurate interpretation of brain signals. The current challenges for further improvement of decoding performance involve:…"
+    "title": "When World Models Stall: Execution-Conditioned Planning in Latent Space",
+    "url": "https://arxiv.org/abs/2612.37206v1",
+    "date": "2026-12-22",
+    "summary": "Latent world models can plan directly from image goals, yet their objective remains Markovian and memoryless: it measures only the predicted distance to the goal and keeps no record of what the controller has already tri…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Interpretable and Sparse Surrogate Biomarker Discovery",
-    "url": "https://arxiv.org/abs/2612.35110v1",
-    "date": "2026-12-21",
-    "summary": "Robust feature selection and biomarker discovery remain central challenges in statistical learning, with direct implications for reliable and interpretable prediction in biomedicine and beyond. While supervised statistic…"
+    "title": "What Transformer FFNs Never See: Theory, Diagnosis, and Lightweight Remediation",
+    "url": "https://arxiv.org/abs/2612.37213v1",
+    "date": "2026-12-22",
+    "summary": "In Transformer attention, distinct weight vectors can yield the same aggregated representation. When the value matrix has rank at most n-2, routes with different dominant source tokens collide on a positive-measure set,…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Spherical Möbius-Poisson Density Networks: Native Probability-Density Representations, Hyperbolic Group Evolution, and Multi-Sphere Factorization",
-    "url": "https://arxiv.org/abs/2612.35132v1",
-    "date": "2026-12-21",
-    "summary": "Standard autoregressive models like Transformers represent hidden states as unbounded Euclidean vectors without concentration semantics, estimating uncertainty via Softmax entropy or external probes. Building on the Möbi…"
+    "title": "A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery",
+    "url": "https://arxiv.org/abs/2612.37229v1",
+    "date": "2026-12-22",
+    "summary": "We present BARK (Barlow Alignment and Rank Regularization for Joint Kinematics), a recurrent locomotion policy for TinyDog, a 12-degree-of-freedom quadruped that uses joint position feedback from encoders as its only sou…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Are Feature Discovery Algorithms Geometrically Biased?",
-    "url": "https://arxiv.org/abs/2612.35140v1",
-    "date": "2026-12-21",
-    "summary": "When feature discovery algorithms in mechanistic interpretability decompose neural activations, does the recovered geometry reflect the structure learned by the network or the geometric preferences of the algorithm? We s…"
+    "title": "Exploring Simple Emergent Intelligence through Organic Learning",
+    "url": "https://arxiv.org/abs/2612.37237v1",
+    "date": "2026-12-22",
+    "summary": "The strongest AI models today use paradigms which result in optimized performances for a narrow scope, which hinders the potential of real world robotic applications, but real brains can achieve a wider scope of tasks wi…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "What Matters When Distilling a Chest X-Ray Foundation Model into an Efficient Student? A Controlled Study under Teacher-Familiar and Teacher-Unseen Cohorts",
-    "url": "https://arxiv.org/abs/2612.35144v1",
-    "date": "2026-12-21",
-    "summary": "Distilling domain-pretrained Vision Transformers into compact backbones offers a practical path to efficient chest X-ray (CXR) deployment, yet what actually drives cross-hospital generalization remains unclear. We conduc…"
+    "title": "Theory-Improved Simulation-Based Inference: Calculate What You Can, Learn the Rest",
+    "url": "https://arxiv.org/abs/2612.37245v1",
+    "date": "2026-12-22",
+    "summary": "Simulation-based inference uses simulated experiments to determine which values of a model's parameters are consistent with measured data. A neural network may learn the combined effect of several physical processes and…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "PTQ4SAM3D: Post-Training Quantization for 3Dfying Anything Model",
-    "url": "https://arxiv.org/abs/2612.35145v1",
-    "date": "2026-12-21",
-    "summary": "Despite its remarkable 3D object reconstruction capabilities, SAM3D incurs substantial computational costs that hinder practical deployment. Post-Training Quantization (PTQ) offers a promising solution, yet existing meth…"
+    "title": "Beyond i.i.d. Streams: Exploiting Label Persistence in Test-Time Adaptation of Vision-Language Models",
+    "url": "https://arxiv.org/abs/2612.37250v1",
+    "date": "2026-12-22",
+    "summary": "Test-time adaptation (TTA) enables vision-language models such as CLIP to adapt to distribution shifts using unlabelled test images. Recent training-free adapters update their state after each image but are typically eva…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
-    "url": "https://arxiv.org/abs/2612.35146v1",
-    "date": "2026-12-21",
-    "summary": "We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model us…"
+    "title": "When Does Physical Information Help Learning? Minimax Rates for Regression under an Approximate Physical Law",
+    "url": "https://arxiv.org/abs/2612.37278v1",
+    "date": "2026-12-22",
+    "summary": "We consider the problem of estimating a regression function from the observations contaminated by random noise when the function satisfies a known linear physical law only approximately. Our estimator is based on physics…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
-    "url": "https://arxiv.org/abs/2612.35149v1",
-    "date": "2026-12-21",
-    "summary": "Open-ended research is the next frontier for reasoning agents. On the live web, agents must navigate ambiguity, weigh conflicting evidence, and deeply investigate under tight cost and latency constraints. This paper intr…"
+    "title": "ORGANIC-BO: Learning a Non-Additive Coupling-Graph Representation of the Search Space for Chemical Reaction Planning",
+    "url": "https://arxiv.org/abs/2612.37281v1",
+    "date": "2026-12-22",
+    "summary": "Incorporating semantic priors and predictive pseudo-labels into Bayesian optimization (BO), as in ChemBOMAS, helps accelerate chemical reaction planning under limited budgets. Although its tree partition implicitly captu…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study",
-    "url": "https://arxiv.org/abs/2612.35161v1",
-    "date": "2026-12-21",
-    "summary": "Iterative unstructured pruning must determine which weights to remove and how much sparsity to introduce without degrading generalization. This study evaluates an iterative pruning procedure combining layer-wise activati…"
+    "title": "Error analysis of PINNs for HJB equations via forward-backward splitting",
+    "url": "https://arxiv.org/abs/2612.37292v1",
+    "date": "2026-12-22",
+    "summary": "We combine physics-informed neural networks (PINNs) with forward-backward (FB) splitting to solve Hamilton--Jacobi--Bellman (HJB) equations in stochastic optimal control. We establish consistency using universal approxim…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "EgoWhale: High-Throughput Ego2Robot Data Synthesis",
-    "url": "https://arxiv.org/abs/2612.35170v1",
-    "date": "2026-12-21",
-    "summary": "Egocentric human-manipulation data has been widely used for robot task training due to its easy collection and large scale. However, the graphical gap between human arms and robots has led to worse training performance.…"
+    "title": "When Does Blocking a Copy Repair Code in Masked Diffusion Language Models?",
+    "url": "https://arxiv.org/abs/2612.37294v1",
+    "date": "2026-12-22",
+    "summary": "A masked diffusion model can confidently restore its own bug after remasking. When does blocking that copy repair code, and when do local edits repay a shorter retry? Choosing positions before penalizing copies gives an…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding",
-    "url": "https://arxiv.org/abs/2612.35187v1",
-    "date": "2026-12-21",
-    "summary": "Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantl…"
+    "title": "Defending Against Partial-Label Backdoor Attacks via Feature Regularization and Label Confusion",
+    "url": "https://arxiv.org/abs/2612.37313v1",
+    "date": "2026-12-22",
+    "summary": "Partial-label learning (PLL) is an important weakly supervised learning paradigm that allows each training example to be equipped with a set of candidate labels where only one is the true label. In practice, the PLL trai…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Data-Driven Reachability with Closed-Loop PAC Guarantees",
-    "url": "https://arxiv.org/abs/2612.35190v1",
-    "date": "2026-12-21",
-    "summary": "This paper addresses the computation of forward reachable sets for discrete-time stochastic dynamical systems with unknown nonlinear dynamics and additive disturbances. While data-driven methods often use sampling techni…"
+    "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
+    "url": "https://arxiv.org/abs/2612.37326v1",
+    "date": "2026-12-22",
+    "summary": "A safety monitor may need to check the same conversation for several behaviours, including some that are hard to infer from the reply alone. SafeJev-9B compresses a frozen language model's activations once and scores a b…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "TreeChunk: Memory-Efficient Prefix-Tree Training via Chunked Backpropagation",
-    "url": "https://arxiv.org/abs/2612.35191v1",
-    "date": "2026-12-21",
-    "summary": "Agentic reinforcement learning (RL) and multi-turn rollout workloads generate batches of trajectories that share long prefixes, naturally forming prefix trees. While recent tree-attention kernels already achieve FlashAtt…"
+    "title": "Foundation Models and Natural Benchmarks for Image Vertical Federated Learning: When Is One Upload Enough?",
+    "url": "https://arxiv.org/abs/2612.37342v1",
+    "date": "2026-12-22",
+    "summary": "Few public image datasets are naturally partitioned across parties, so image vertical federated learning (VFL) methods are mostly evaluated on synthetic splits of centralized datasets. Such splits can make parties strong…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Recovery Misread as Relapse: Benchmarking Temporal Trajectory Blindness in Social Media Mental Health Screening",
-    "url": "https://arxiv.org/abs/2612.35202v1",
-    "date": "2026-12-21",
-    "summary": "Automated social media screening is increasingly explored to identify people needing mental health support. Consider this post: \"Last year I was depressed and hopeless, crying every night and pushing everyone away. These…"
+    "title": "Shattering, Stars, and Thresholds",
+    "url": "https://arxiv.org/abs/2612.37345v1",
+    "date": "2026-12-22",
+    "summary": "We prove that every finite binary concept class of VC dimension $d$, star number $\\mathfrak{s}$, and threshold dimension $\\mathfrak{t}$ has at most $(2+\\mathfrak{s}+\\mathfrak{t})^{O(d)}$ concepts, and that the linear dep…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "UniRL: A Unified Framework for Generative Reinforcement Learning",
-    "url": "https://arxiv.org/abs/2612.35213v1",
-    "date": "2026-12-21",
-    "summary": "We present UniRL, a unified programming model and distributed runtime for reinforcement learning across single-stage and composed multimodal generative workflows. UniRL organizes trajectories into stage layers that recor…"
+    "title": "How Communication Shapes Convergence and Generalization in Decentralized Training: A Feature Learning Perspective",
+    "url": "https://arxiv.org/abs/2612.37375v1",
+    "date": "2026-12-22",
+    "summary": "As data, model, and client populations continue to grow, decentralized learning has emerged as an important paradigm for training without a central server. Despite its practical relevance, existing theory has largely foc…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Reconstruct What Matters: Representation Cleaning for Sparse Autoencoders",
-    "url": "https://arxiv.org/abs/2612.35258v1",
-    "date": "2026-12-21",
-    "summary": "Mechanistic interpretability aims to uncover how deep neural networks (DNNs) represent and process information, for example, by mapping neural representations to semantically meaningful concepts. In this context, sparse…"
+    "title": "Distance Profile Distance Hierarchy for Gromov--Wasserstein",
+    "url": "https://arxiv.org/abs/2612.37398v1",
+    "date": "2026-12-22",
+    "summary": "The distance profile distance (DPD) is a computable lower bound on the Gromov--Wasserstein (GW) distance, but it can vanish between non-isomorphic metric measure spaces. In this paper, we introduce a hierarchy of \\emph{h…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Federated Multi-Relational Data Synthesis with Differential Privacy",
-    "url": "https://arxiv.org/abs/2612.35274v1",
-    "date": "2026-12-21",
-    "summary": "Traditional differentially private data synthesis algorithms predominantly assume centralized access to the protected data. This assumption overlooks the practical setting in which data is horizontally partitioned across…"
+    "title": "Two-pass Trajectory Calibration for Post-training Quantization",
+    "url": "https://arxiv.org/abs/2612.37417v1",
+    "date": "2026-12-22",
+    "summary": "In post-training quantization (PTQ), learned per-row codebooks are typically fitted once on the weights where an error compensation engine such as GPTQ or LDLQ starts from. The engine, however, does not round those weigh…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Learning Self-Supervised Multimodal Health Time Series Representations by Selecting from a Library of Shared Dynamical Systems",
-    "url": "https://arxiv.org/abs/2612.35302v1",
-    "date": "2026-12-21",
-    "summary": "Multimodal time-series contrastive learning is a promising approach for learning features that track health states across subjects from unlabeled continuous wearable recordings. Many clinical states of interest are defin…"
+    "title": "Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers",
+    "url": "https://arxiv.org/abs/2612.37426v1",
+    "date": "2026-12-22",
+    "summary": "Compressing long prefix key-value (KV) caches into compact parametric operators promises $O(1)$-memory inference, as recently formulated by NTK-Attention (Liang et al., 2025). However, scaling static Neural Tangent Kerne…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Instance Reweighting for Adversarial Training Helps Only Against the Training Attack",
-    "url": "https://arxiv.org/abs/2612.35310v1",
-    "date": "2026-12-21",
-    "summary": "Adversarial training is one of the most effective defenses against adversarial examples, but it is computationally expensive due to the repeated generation of adversarial samples. In practice, efficient yet suboptimal at…"
+    "title": "BioSerenity-H1: Pretraining EEG Foundation Models with Entropy-Based Deep Clustering",
+    "url": "https://arxiv.org/abs/2612.37439v1",
+    "date": "2026-12-22",
+    "summary": "Foundation models pretrained without labels on large EEG corpora promise representations that transfer to clinical tasks, where labeled recordings are scarce. Most of them are pretrained by masked reconstruction, which g…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task",
-    "url": "https://arxiv.org/abs/2612.35319v1",
-    "date": "2026-12-21",
-    "summary": "Understanding whether large language models (LLMs) reuse circuit components/mechanisms across tasks is a central question in mechanistic interpretability. However, circuit overlap does not always predict the ability for…"
+    "title": "Duality-Based Neural Warm Starts for TV-Minimization",
+    "url": "https://arxiv.org/abs/2612.37449v1",
+    "date": "2026-12-22",
+    "summary": "In this paper, we construct primal-dual neural warm starts for the nonsmooth total variation (TV) minimization problem. An edge-based primal-dual graph neural network predicts admissible primal-dual pairs in the Crouzeix…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "When Does the Prediction Goal Change the Next Intervention?",
-    "url": "https://arxiv.org/abs/2612.35324v1",
-    "date": "2026-12-21",
-    "summary": "When does an experimenter need to clarify which outputs matter? For Gaussian responses on a known causal graph, we give a finite test for whether one intervention maximizes predictive information across a range of priori…"
+    "title": "Visibility Patterns as a Source of Identifiability in Causal Representation Learning",
+    "url": "https://arxiv.org/abs/2612.37461v1",
+    "date": "2026-12-22",
+    "summary": "Partial observability can make a system's current state harder to estimate. Yet the pattern of partial observations can help identify the causal factors that make up that state. We show that changing which factors are me…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Language-Reasoning JEPA: A Latent World Model for Planning over Language",
-    "url": "https://arxiv.org/abs/2612.35332v1",
-    "date": "2026-12-21",
-    "summary": "Language models solve reasoning problems by generating one step after another, each according to its likelihood, without an explicit prediction of what a step would lead to before it is taken. In visual planning, such pr…"
+    "title": "Non-parametric diffusion models for proteins",
+    "url": "https://arxiv.org/abs/2612.37480v1",
+    "date": "2026-12-22",
+    "summary": "Most modern generative protein design methods rely on neural networks. Can new proteins instead be generated directly from data? Diffusion models offer a natural setting for non-parametric generation: recurring local geo…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Anticipating Domain Shifts via Geometry-Guided Functional Probing",
-    "url": "https://arxiv.org/abs/2612.35338v1",
-    "date": "2026-12-21",
-    "summary": "Domain generalization (DG) aims to learn a model from multiple source domains that remains reliable on unseen target domains. Recent studies have sought flat minima in the loss landscape to enhance robustness to diverse…"
+    "title": "Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment",
+    "url": "https://arxiv.org/abs/2612.37493v1",
+    "date": "2026-12-22",
+    "summary": "As LLM agents work longer with less supervision, oversight increasingly depends on monitors to detect scheming. Prior work typically employs scheming monitors that run asynchronously after the trajectory has completed, a…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins",
-    "url": "https://arxiv.org/abs/2612.35342v1",
-    "date": "2026-12-21",
-    "summary": "Digital twins (DTs) are increasingly extended with Artificial Intelligence/Machine Learning (AI/ML). A core objective being pursued using these smart DTs is to enable prediction, adaptation, and decision making in societ…"
+    "title": "Scaling Graph Neural Bandits to Million-Molecule Virtual Screening",
+    "url": "https://arxiv.org/abs/2612.37496v1",
+    "date": "2026-12-22",
+    "summary": "Molecules are naturally represented as graphs, making graph neural networks well suited for virtual screening. However, scaling graph-bandit methods to millions of molecules remains computationally challenging. Graph neu…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "ADP: Activation-Driven Neuron Pruning",
-    "url": "https://arxiv.org/abs/2612.35343v1",
-    "date": "2026-12-21",
-    "summary": "Pruning enables the deployment of deep neural networks on resource-constrained hardware by substantially reducing model size and inference latency. Among existing approaches, sparsity-based pruning shows promise for remo…"
+    "title": "Square-Root Bounds for Strong Regret and Violation in Linear CMDPs without Strict Feasibility",
+    "url": "https://arxiv.org/abs/2612.37497v1",
+    "date": "2026-12-22",
+    "summary": "We study online learning in linear constrained Markov decision processes when the utility target can equal the largest attainable utility. We bound strong regret and strong constraint violation, which count reward and ut…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "RoboVIF: Do Robots Follow What They Are Shown?",
-    "url": "https://arxiv.org/abs/2612.35352v1",
-    "date": "2026-12-21",
-    "summary": "A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We formally study visual instruction following (VIF): inferring the task…"
+    "title": "Sequential Data Assimilation using Rolling Diffusion Models with Editable History",
+    "url": "https://arxiv.org/abs/2612.37501v1",
+    "date": "2026-12-22",
+    "summary": "Data assimilation (DA) combines dynamical models with observations to estimate the hidden states of complex systems. Classical methods such as the ensemble Kalman filter struggle under highly non-Gaussian dynamics, while…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Pick Two: Soundness, Depth, and Contraction in Learned Hamilton-Jacobi Safety Values",
-    "url": "https://arxiv.org/abs/2612.35355v1",
-    "date": "2026-12-21",
-    "summary": "Learned Hamilton-Jacobi (HJ) safety values are increasingly used as safety filters for autonomous systems. To learn these safety values via temporal differences, the safety backup is discounted. We show that discounting…"
+    "title": "Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents",
+    "url": "https://arxiv.org/abs/2612.37502v1",
+    "date": "2026-12-22",
+    "summary": "How precisely can a language agent control a learned association once it has identified the relevant weights? In weight-space programming (WSP), language agents inspect and directly modify the parameters of neural networ…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation",
-    "url": "https://arxiv.org/abs/2612.35368v1",
-    "date": "2026-12-21",
-    "summary": "Tabular foundation models use labeled examples as context, with the computational cost of standard attention growing quadratically with context size. Smaller contexts can reduce inference costs, and at a fixed size, synt…"
+    "title": "Sparse Quantum Linear Bandits with Polylogarithmic Regret",
+    "url": "https://arxiv.org/abs/2612.37509v1",
+    "date": "2026-12-22",
+    "summary": "We study sparse linear bandits with an unknown $s$-sparse parameter $θ\\in\\mathbb{R}^d$ under quantum reward access, where the learner queries actions through oracles that encode reward distributions. For rewards with var…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Equivariance Begins at the Source: Characterizing Compatible Sources for Generative Robot Policies",
-    "url": "https://arxiv.org/abs/2612.35371v1",
-    "date": "2026-12-21",
-    "summary": "Equivariant transport alone does not guarantee an equivariant manipulation policy. A compatible source distribution--one that transforms consistently with the observation--is required. We show that, under an invertible e…"
+    "title": "GroupIndex: Accelerating Sparse Attention via Learned Cross-Query Indexing",
+    "url": "https://arxiv.org/abs/2612.37542v1",
+    "date": "2026-12-22",
+    "summary": "DeepSeek Sparse Attention (DSA) attends to only a few keys per query, but its indexer still scans the entire prefix for every query. This scan can dominate long-context prefill. Reusing selections across layers or activa…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "The Dimension-Free Query Complexity of Exact Gaussian Tilting",
-    "url": "https://arxiv.org/abs/2612.35381v1",
-    "date": "2026-12-21",
-    "summary": "How much more expensive is exact sampling than sampling with total variation error $0.99$? Can we sample from Gaussian tilted measures at the same cost no matter the dimension? We prove that drawing an exact sample from…"
+    "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+    "url": "https://arxiv.org/abs/2612.37545v1",
+    "date": "2026-12-22",
+    "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours o…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "AI readers of medical images share more misses with each other than with human readers",
-    "url": "https://arxiv.org/abs/2612.35396v1",
-    "date": "2026-12-21",
-    "summary": "Two clinicians can independently interpret the same medical image to reduce the risk of missing an abnormality. Screening trials now test artificial intelligence (AI) as one reader. Replacing both clinicians requires kno…"
+    "title": "Value Anchored Reinforcement Learning in Many-Agent Systems",
+    "url": "https://arxiv.org/abs/2612.37546v1",
+    "date": "2026-12-22",
+    "summary": "Mean-field RL and its variants have served as a foundation for scalable learning in many-agent systems. We note this approach has built-in assumptions of homogeneity (in the agents' knowledge of the joint action space) a…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "When the Population Prior Is the Ceiling: On the Recoverability of Individual Affective Differences in EEG-fNIRS Continuous Emotion Regression under Small-Cohort Data",
-    "url": "https://arxiv.org/abs/2612.35404v1",
-    "date": "2026-12-21",
-    "summary": "We study continuous valence-arousal regression from synchronized EEG and fNIRS, under an evaluation protocol that pairs a fixed set of stimulus videos with new subjects. This shared-stimulus setting makes a population st…"
+    "title": "Wasserstein-Barycenter Parts for Robust Visual Retrieval",
+    "url": "https://arxiv.org/abs/2612.37547v1",
+    "date": "2026-12-22",
+    "summary": "Visual retrieval has to work under severe nuisance more and more often, where changes in sensor, viewpoint or modality alter the pixels but not the identity of the target. Such changes wash out texture and colour, while…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks",
-    "url": "https://arxiv.org/abs/2612.35406v1",
-    "date": "2026-12-21",
-    "summary": "Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewards (RLVR). A self-teacher with privileged information (e.g., a reference solution) provides dense token-level supervisi…"
+    "title": "When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification",
+    "url": "https://arxiv.org/abs/2612.37559v1",
+    "date": "2026-12-22",
+    "summary": "Typed decision models, often called System One models, return a probability for each of several described options, so they need no training labels. With a few labels, practitioners could instead fine-tune a small encoder…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Optimal LLM Scheduling: What Is Impossible vs. What Is Achievable",
-    "url": "https://arxiv.org/abs/2612.35423v1",
-    "date": "2026-12-21",
-    "summary": "Up to now, formulating an LLM scheduling algorithm that approaches the mean end-to-end request latency of the optimal scheduler has remained an open problem. Currently, the strongest-known performance guarantees are achi…"
+    "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2612.37570v1",
+    "date": "2026-12-22",
+    "summary": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their differ…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Intellect-4",
-    "url": "https://arxiv.org/abs/2612.35428v1",
-    "date": "2026-12-21",
-    "summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-param…"
+    "title": "Jet Geometry and Ratchet Flow: A Scale-Native Analysis of Neural Networks",
+    "url": "https://arxiv.org/abs/2612.37603v1",
+    "date": "2026-12-22",
+    "summary": "What geometry do neural networks natively inhabit? Smooth-manifold calculus breaks down across activation kinks and unit symmetries, splitting learning into three apparent paradoxes: how discrete updates extract features…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Simultaneous Estimation and Uncertainty Quantification for Physics-Constrained Machine Learning using Variational Inference",
-    "url": "https://arxiv.org/abs/2612.35431v1",
-    "date": "2026-12-21",
-    "summary": "Physics-constrained machine learning (PCML) models embed physical knowledge into machine learning models to improve data efficiency, generalizability, and consistency. Quantifying the uncertainty of these models is criti…"
+    "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+    "url": "https://arxiv.org/abs/2612.37607v1",
+    "date": "2026-12-22",
+    "summary": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs",
-    "url": "https://arxiv.org/abs/2612.35440v1",
-    "date": "2026-12-21",
-    "summary": "Nothing in the word viscount says that it outranks baron, yet language models answer most questions about such ordered categories correctly, even though their order is a convention that cannot be read off the words. Curr…"
+    "title": "Evidence Grounding Without the Global Caution Shortcut",
+    "url": "https://arxiv.org/abs/2612.37616v1",
+    "date": "2026-12-22",
+    "summary": "Teaching models to answer with evidence and abstain without it should be simple, yet supervised fine-tuning (SFT) on minimal pairs still leaves them refusing answerables while missing omissions. Across three 7B backbones…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale",
-    "url": "https://arxiv.org/abs/2612.35451v1",
-    "date": "2026-12-21",
-    "summary": "Computational modeling underpins advances across physics, chemistry, and materials science, and growing quantum mechanical datasets and compute create an opportunity for more general atomistic models. We show that empiri…"
+    "title": "RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping",
+    "url": "https://arxiv.org/abs/2612.37619v1",
+    "date": "2026-12-22",
+    "summary": "World-model planners choose a robot's actions by refining candidate action sequences over a fixed number of search rounds, and each round evaluates every candidate with the world model. However, additional rounds can kee…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Statistical and numerical precision for scaling classical IQP training on GPUs",
-    "url": "https://arxiv.org/abs/2612.35464v1",
-    "date": "2026-12-21",
-    "summary": "Instantaneous quantum polynomial-time (IQP) circuits can be trained classically with the maximum mean discrepancy (MMD), even when sampling from them is conjectured to be hard. Each training step estimates the loss from…"
+    "title": "Unified Adversarial Discovery of Discrete and Continuous Symmetries",
+    "url": "https://arxiv.org/abs/2612.37641v1",
+    "date": "2026-12-22",
+    "summary": "Knowing the symmetries of data enables the creation of machine learning models with stronger inductive biases, better sample efficiency, and improved generalisation. But often, little is known about them a priori (their…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution",
-    "url": "https://arxiv.org/abs/2612.35469v1",
-    "date": "2026-12-21",
-    "summary": "Spatially-varying imaging operators arise naturally in many computational imaging systems, including miniaturized microscopes, metalenses, and atmospheric turbulence, where the point spread function (PSF) varies across t…"
+    "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+    "url": "https://arxiv.org/abs/2612.37651v1",
+    "date": "2026-12-22",
+    "summary": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "scikit-bayes: Generative and Hybrid Semi-Naive Bayesian Classifiers in Python",
-    "url": "https://arxiv.org/abs/2612.35475v1",
-    "date": "2026-12-21",
-    "summary": "scikit-bayes provides a range of semi-naive Bayesian network classifiers in Python that conform to the scikit-learn API. They rely on reducing the estimation of all conditionals given attribute parents to Naive Bayes on…"
+    "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
+    "url": "https://arxiv.org/abs/2612.37660v1",
+    "date": "2026-12-22",
+    "summary": "Federated distillation enables collaborative learning across heterogeneous client models by exchanging soft labels on a shared proxy dataset. Advanced methods employ density-ratio estimators to learn each client's data d…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
-    "url": "https://arxiv.org/abs/2612.35476v1",
-    "date": "2026-12-21",
-    "summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewritin…"
+    "title": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths",
+    "url": "https://arxiv.org/abs/2612.37670v1",
+    "date": "2026-12-22",
+    "summary": "Task vectors encode task-specific adaptations as layer-wise differences between fine-tuned and pre-trained model weights. Existing re-basin methods transfer task vectors from a source to a target architecture by aligning…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "SyncStream: Implicit Two-View Video Streaming",
-    "url": "https://arxiv.org/abs/2612.35477v1",
-    "date": "2026-12-21",
-    "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a se…"
+    "title": "Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media",
+    "url": "https://arxiv.org/abs/2612.37678v1",
+    "date": "2026-12-22",
+    "summary": "A surrogate for a localized source must predict how the entire solution field changes when the source moves. We study how to communicate the source position to a convolutional network that also receives a heterogeneous c…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
-    "url": "https://arxiv.org/abs/2612.35488v1",
-    "date": "2026-12-21",
-    "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agen…"
+    "title": "Learning Conditional and Joint Transmitter Placement from City Maps",
+    "url": "https://arxiv.org/abs/2612.37681v1",
+    "date": "2026-12-22",
+    "summary": "Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many candidate deployments of every new map. We instead train networks to…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
-    "url": "https://arxiv.org/abs/2612.35501v1",
-    "date": "2026-12-21",
-    "summary": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads…"
+    "title": "VoxWM: A Self-Evolving Voxel World Model",
+    "url": "https://arxiv.org/abs/2612.37697v1",
+    "date": "2026-12-22",
+    "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-    "url": "https://arxiv.org/abs/2612.35519v1",
-    "date": "2026-12-21",
-    "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven…"
+    "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
+    "url": "https://arxiv.org/abs/2612.37709v1",
+    "date": "2026-12-22",
+    "summary": "Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework that uses the target m…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-    "url": "https://arxiv.org/abs/2612.35527v1",
-    "date": "2026-12-21",
-    "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decodin…"
+    "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+    "url": "https://arxiv.org/abs/2612.37718v1",
+    "date": "2026-12-22",
+    "summary": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (…"
   },
   {
     "company": "arXiv · ML",
     "companySlug": "arxiv-ml",
-    "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-    "url": "https://arxiv.org/abs/2612.35528v1",
-    "date": "2026-12-21",
-    "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explore…"
+    "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+    "url": "https://arxiv.org/abs/2612.37744v1",
+    "date": "2026-12-22",
+    "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage…"
   }
 ]
