@@ -2,7 +2,15 @@
   {
     "company": "Lyft",
     "companySlug": "lyft",
-    "title": "From bandits to production: lessons from Lyft’s ML infrastructure journey",
+    "title": "Why causality is hard in a two-sided market (aired Jun 13, 2023)",
+    "url": "https://eng.lyft.com/why-causality-is-hard-in-a-two-sided-market-aired-jun-13-2023-bf18dbdda78b?source=rss----25cd379abb8---4",
+    "date": "2026-12-24",
+    "summary": "Data scientist DJ Rich explains what it takes to model cause and effect when every rider and driver affects everyone else. Correlation is easy to find in rideshare data. Cause is much harder: a change that helps riders c…"
+  },
+  {
+    "company": "Lyft",
+    "companySlug": "lyft",
+    "title": "Lyft’s ML infrastructure journey (aired Jan 18, 2024)",
     "url": "https://eng.lyft.com/from-bandits-to-production-lessons-from-lyfts-ml-infrastructure-journey-8969771ce6a8?source=rss----25cd379abb8---4",
     "date": "2026-12-22",
     "summary": "Software engineers Konstantin Gizdarski and Jonas Timmermann explain how Lyft takes reinforcement learning from idea to production. Advanced techniques like reinforcement learning and contextual bandits sound great in a…"
@@ -10,7 +18,7 @@
   {
     "company": "Lyft",
     "companySlug": "lyft",
-    "title": "From your ETA to your price: the machine learning behind every Lyft ride",
+    "title": "From ETAs to dynamic pricing (aired Nov 4, 2024)",
     "url": "https://eng.lyft.com/from-your-eta-to-your-price-the-machine-learning-behind-every-lyft-ride-b0d2f924a224?source=rss----25cd379abb8---4",
     "date": "2026-12-22",
     "summary": "ML Engineer Rachita Naik explains where machine learning shows up in every Lyft ride, starting with the ETA you see in the app. When you request a Lyft, several ML models are already working: estimating when your driver…"
@@ -18,7 +26,7 @@
   {
     "company": "Lyft",
     "companySlug": "lyft",
-    "title": "What it takes to ship ETA models that 30 Lyft services depend on",
+    "title": "How Lyft ships its ETA models (aired May 9, 2024)",
     "url": "https://eng.lyft.com/what-it-takes-to-ship-eta-models-that-30-lyft-services-depend-on-0d0dfe230422?source=rss----25cd379abb8---4",
     "date": "2026-12-22",
     "summary": "Deeksha Goyal and Michael Sun explain what it takes to change the arrival-time predictions that pricing, matching and riders all rely on. Every Lyft ride starts with an ETA. Pricing, driver matching and the arrival time…"
@@ -26,7 +34,7 @@
   {
     "company": "Lyft",
     "companySlug": "lyft",
-    "title": "When simple beats optimal: how Lyft designs its airport marketplace",
+    "title": "Simple or optimal? Trade-offs in running Lyft’s airport marketplace (aired Oct 31, 2023)",
     "url": "https://eng.lyft.com/when-simple-beats-optimal-how-lyft-designs-its-airport-marketplace-7cde95d9e4bb?source=rss----25cd379abb8---4",
     "date": "2026-12-22",
     "summary": "Staff Data Scientist Arman Jabbari talks about when a simpler solution beats the mathematically best one. Airports are one of the most demanding parts of a rideshare marketplace. Rider and driver experiences have to stay…"
@@ -34,7 +42,7 @@
   {
     "company": "Lyft",
     "companySlug": "lyft",
-    "title": "Every minute counts: inside Lyft’s real-time ML feature pipeline",
+    "title": "How Lyft builds ML features in real time (aired Jul 25, 2025)",
     "url": "https://eng.lyft.com/how-lyft-builds-ml-features-in-real-time-rakesh-kumar-on-mlops-community-521922ab7c57?source=rss----25cd379abb8---4",
     "date": "2026-12-21",
     "summary": "Senior Staff Software Engineer Rakesh Kumar walks through how Lyft keeps marketplace data fresh to the minute for its ML models. Pricing, ETAs and matching all depend on what is happening in the marketplace right now. Da…"
@@ -58,7 +66,7 @@
   {
     "company": "Lyft",
     "companySlug": "lyft",
-    "title": "Time series vs. deep learning: how Lyft picks models for real-time forecasts",
+    "title": "Real-Time Forecasting Faceoff: Time series or deep learning? (aired Apr 11, 2025)",
     "url": "https://eng.lyft.com/time-series-or-deep-learning-real-time-forecasting-at-lyft-josh-xi-on-mlops-community-79ffa5239709?source=rss----25cd379abb8---4",
     "date": "2026-12-21",
     "summary": "Marketplace data scientist Josh Xi compares classic time series models with deep neural networks for the forecasts behind Lyft pricing and driver incentives. Lyft’s pricing and driver incentives depend on forecasts of wh…"

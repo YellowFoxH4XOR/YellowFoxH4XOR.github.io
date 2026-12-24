@@ -2,6 +2,14 @@
   {
     "company": "Cloudflare",
     "companySlug": "cloudflare",
+    "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+    "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+    "date": "2026-12-23",
+    "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput."
+  },
+  {
+    "company": "Cloudflare",
+    "companySlug": "cloudflare",
     "title": "Introducing Autonomous WAF: The attack is in the pattern",
     "url": "https://blog.cloudflare.com/autonomous-waf/",
     "date": "2026-12-22",
@@ -390,13 +398,5 @@
     "url": "https://blog.cloudflare.com/post-quantum-geo-key-manager/",
     "date": "2026-10-23",
     "summary": "Cloudflare's new post-quantum GeoKey Manager protects geographically fenced decryption keys from harvest now, decrypt later attacks. Learn how we redesigned our cryptography stack to support strict data sovereignty in a…"
-  },
-  {
-    "company": "Cloudflare",
-    "companySlug": "cloudflare",
-    "title": "Localizing compliance at scale: Achieving South Korea’s ISMS certification",
-    "url": "https://blog.cloudflare.com/k-isms/",
-    "date": "2026-10-22",
-    "summary": "Cloudflare has achieved South Korea's ISMS certification following an audit across 80 controls. Learn how we localized user consent flows, adapted social sign-up paths at the edge, and validated our global security progr…"
   }
 ]
