@@ -2,6 +2,14 @@
   {
     "company": "GitHub",
     "companySlug": "github",
+    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+    "date": "2026-12-28",
+    "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-archite…"
+  },
+  {
+    "company": "GitHub",
+    "companySlug": "github",
     "title": "What if your data analytics agent can learn in between requests?",
     "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
     "date": "2026-12-22",
@@ -390,13 +398,5 @@
     "url": "https://github.blog/engineering/architecture-optimization/from-2500-requests-to-24-rebuilding-star-history-without-the-stargazers/",
     "date": "2026-10-14",
     "summary": "Our new repo star history API now provides trends without returning individual identities or requiring unbounded database work. These are the engineering tradeoffs we made. The post From 2,500 requests to 24: Rebuilding…"
-  },
-  {
-    "company": "GitHub",
-    "companySlug": "github",
-    "title": "GitHub availability report: September 2026",
-    "url": "https://github.blog/news-insights/company-news/github-availability-report-september-2026/",
-    "date": "2026-10-14",
-    "summary": "In September, we experienced two incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: September 2026 appeared first on The GitHub Blog ."
   }
 ]
